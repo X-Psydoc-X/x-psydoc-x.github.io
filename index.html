@@ -6,19 +6,19 @@
     
     <!-- SEO-ОПТИМІЗАЦІЯ ТА АВТОРСТВО -->
     <title>Психологічна допомога в Рівному | Катерина ТАРАСОВА (PsyDoc) & Анастасія Кульчицька</title>
-    <meta name="description" content="Кваліфікована психологічна допомога в Рівному. Кризовий психолог Катерина ТАРАСОВА (PsyDoc), військовий психолог, робота з ПТСР та травмою, адаптація ветеранів. Сімейний та дитячий психолог Анастасія Кульчицька. Авторське програмне забезпечення PsyMetaStudio для психотерапевтів.">
-    <meta name="keywords" content="Катерина Тарасова, PsyDoc, Катерина ТАРАСОВА, психологічна допомога, консультація психолога онлайн, психолог у Рівному, кризовий психолог, військовий психолог, ПТСР, робота з психологічною травмою, сімейний психолог, дитячий психолог, КПТ, EMDR, програма для психолога, PsyMetaStudio">
+    <meta name="description" content="Кваліфікована психологічна допомога в Рівному. Кризовий психолог Катерина ТАРАСОВА (PsyDoc), військовий психолог, робота з ПТСР та травмою, адаптація ветеранів. Сімейний та дитячий психолог Анастасія Кульчицька. Авторська книга «Ключ до клієнта. Інтегративний інструментарій» та програмне забезпечення PsyMetaStudio для психотерапевтів.">
+    <meta name="keywords" content="Катерина Тарасова, PsyDoc, Катерина ТАРАСОВА, психологічна допомога, консультація психолога онлайн, психолог у Рівному, кризовий психолог, військовий психолог, ПТСР, робота з психологічною травмою, сімейний психолог, дитячий психолог, КПТ, EMDR, програма для психолога, PsyMetaStudio, Ключ до клієнта, Інтегративний інструментарій">
     <meta name="author" content="Катерина ТАРАСОВА (PsyDoc) & Анастасія Кульчицька">
 
     <!-- Open Graph для соцмереж -->
     <meta property="og:title" content="Психологічна допомога в Рівному | Катерина ТАРАСОВА (PsyDoc)">
-    <meta property="og:description" content="Професійна психологічна підтримка, кризове консультування, допомога ветеранам та авторські цифрові інструменти (PsyMetaStudio) для психотерапевтів.">
+    <meta property="og:description" content="Професійна психологічна підтримка, кризове консультування, допомога ветеранам, авторська книга «Ключ до клієнта» та цифрові інструменти (PsyMetaStudio) для психотерапевтів.">
     <meta property="og:type" content="website">
 
     <!-- ФАВІКОН -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
     
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --bg: #111815;
@@ -27,6 +27,10 @@
             --accent-glow: #8fbfa7;
             --card-bg: rgba(255, 255, 255, 0.03);
             --border: rgba(255, 255, 255, 0.08);
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -320,6 +324,162 @@
             font-weight: 300;
         }
 
+        /* АВТОРСЬКА КНИГА (Ключ до клієнта) */
+        .book-section {
+            background: linear-gradient(135deg, rgba(28, 35, 31, 0.82) 0%, rgba(17, 24, 21, 0.96) 100%);
+            border: 1px solid rgba(226, 135, 102, 0.35);
+            border-radius: 24px;
+            padding: 40px;
+            margin-bottom: 50px;
+            box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
+        }
+
+        .book-section h3 {
+            font-size: 1.85rem;
+            font-weight: 500;
+            color: var(--text);
+            margin: 0 0 10px;
+            line-height: 1.3;
+        }
+
+        .book-subtitle {
+            color: #cbd5e1;
+            font-weight: 300;
+            font-size: 1rem;
+            margin: 0 0 25px;
+        }
+
+        .book-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+            margin-bottom: 25px;
+        }
+
+        .book-stat {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 16px 12px;
+            text-align: center;
+        }
+
+        .book-stat strong {
+            display: block;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--accent-warm);
+            line-height: 1.2;
+            margin-bottom: 4px;
+        }
+
+        .book-stat span {
+            font-size: 0.82rem;
+            color: #cbd5e1;
+            font-weight: 300;
+        }
+
+        .book-lead {
+            color: #e5e7eb;
+            font-weight: 300;
+            font-size: 0.98rem;
+            margin: 0 0 22px;
+        }
+
+        .book-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 28px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 24px;
+        }
+
+        .book-list li {
+            position: relative;
+            padding-left: 24px;
+            font-size: 0.92rem;
+            color: #cbd5e1;
+            font-weight: 300;
+        }
+
+        .book-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-glow);
+            font-weight: 700;
+        }
+
+        .book-purchase {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 24px 28px;
+            background: rgba(0, 0, 0, 0.28);
+            border: 1px solid rgba(143, 191, 167, 0.25);
+            border-radius: 18px;
+        }
+
+        .book-price-label {
+            display: block;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-glow);
+            margin-bottom: 4px;
+            font-weight: 600;
+        }
+
+        .book-price-current {
+            display: block;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1.2;
+        }
+
+        .book-format {
+            display: block;
+            font-size: 0.85rem;
+            color: #9ca3af;
+            margin-top: 6px;
+            font-weight: 300;
+        }
+
+        .btn-tg {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #229ED9 0%, #1a85b8 100%);
+            color: #ffffff;
+            padding: 16px 32px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.98rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(34, 158, 217, 0.28);
+        }
+
+        .btn-tg:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 26px rgba(34, 158, 217, 0.42);
+            filter: brightness(1.06);
+        }
+
+        .book-note {
+            margin: 16px 0 0;
+            font-size: 0.85rem;
+            color: #9ca3af;
+            text-align: center;
+            font-weight: 300;
+        }
+
         .action-block {
             border-top: 1px solid var(--border);
             padding-top: 50px;
@@ -354,7 +514,11 @@
         }
 
         @media (max-width: 900px) {
-            .team-grid, .software-features { grid-template-columns: 1fr; gap: 25px; }
+            .team-grid, .software-features, .book-list { grid-template-columns: 1fr; gap: 20px; }
+            .book-stats { grid-template-columns: repeat(2, 1fr); }
+            .book-section, .software-section, .profile-card { padding: 26px 20px; }
+            .book-purchase { flex-direction: column; align-items: stretch; text-align: center; padding: 20px; }
+            .btn-tg { width: 100%; box-sizing: border-box; }
             header { padding: 30px 15px 20px; }
             header h1 { font-size: 2.1rem; }
         }
@@ -364,6 +528,7 @@
 
     <nav>
         <a href="index.html" class="active">Головна</a>
+        <a href="#book-klyuch-do-klienta">Авторська книга</a>
         <a href="practice.html">Кабінет самодопомоги</a>
         <a href="contacts.html">Контакти та запис</a>
     </nav>
@@ -419,6 +584,59 @@
             </div>
         </section>
 
+        <!-- АВТОРСЬКА ЕЛЕКТРОННА КНИГА (Ключ до клієнта) -->
+        <section id="book-klyuch-do-klienta" class="book-section">
+            <span class="role-tag">Авторська електронна книга (PDF)</span>
+            <h3>📖 «Ключ до клієнта. Інтегративний інструментарій»</h3>
+            <p class="book-subtitle">
+                Практичний настільний довідник для психологів, психотерапевтів і кризових фахівців від <b>Катерини ТАРАСОВОЇ (PsyDoc)</b>
+            </p>
+
+            <div class="book-stats">
+                <div class="book-stat"><strong>185</strong><span>сторінок практики</span></div>
+                <div class="book-stat"><strong>74</strong><span>клінічні протоколи</span></div>
+                <div class="book-stat"><strong>270</strong><span>покрокових технік</span></div>
+                <div class="book-stat"><strong>40+</strong><span>напрямів терапії</span></div>
+            </div>
+
+            <p class="book-lead">
+                Книга, яка лежить на столі терапевта під час сесій. Без води й «чарівних пігулок» — лише чіткі алгоритми, перевірені інтервенції та живі формулювання для реальної клінічної практики.
+            </p>
+
+            <ul class="book-list">
+                <li>Експрес-діагностика за 5 хвилин і матриця «Якщо у клієнта X → використовуй Y»</li>
+                <li>Антикризові протоколи: суїцидальний ризик, паніка, дисоціація, агресія</li>
+                <li>Окремі блоки для роботи з травмою війни, ПТСР, безсонням та виснаженням</li>
+                <li>Авторський тест «ПсихоКомпас» із ключем для вибору стратегії</li>
+                <li>Профілактика вигорання та самопідтримка самого терапевта</li>
+                <li>5 додатків: бланки для сесій, пам’ятка першої сесії, словник технік і 50+ відповідей клієнту</li>
+            </ul>
+
+            <div class="book-purchase">
+                <div>
+                    <span class="book-price-label">Вартість електронної версії</span>
+                    <span class="book-price-current">550 грн</span>
+                    <span class="book-format">Формат: PDF (185 стор.) · зручно читати з телефона, ПК та друкувати бланки</span>
+                </div>
+
+                <a
+                    class="btn-tg"
+                    href="https://t.me/x_psydoc_x?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D1%80%D0%B8%D0%B4%D0%B1%D0%B0%D1%82%D0%B8%20%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%83%20%D0%BA%D0%BD%D0%B8%D0%B3%D1%83%20%C2%AB%D0%9A%D0%BB%D1%8E%D1%87%20%D0%B4%D0%BE%20%D0%BA%D0%BB%D1%96%D1%94%D0%BD%D1%82%D0%B0.%20%D0%86%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%B9%20%D1%96%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D1%96%D0%B9%C2%BB%20(PDF)."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.941z"/>
+                    </svg>
+                    Придбати книгу в Telegram
+                </a>
+            </div>
+
+            <p class="book-note">
+                Оплата за реквізитами → отримання PDF-файлу особисто в Telegram одразу після підтвердження оплати.
+            </p>
+        </section>
+
         <!-- КОМАНДА (Психологині) -->
         <div class="team-grid">
             
@@ -434,7 +652,9 @@
 
                     <div class="info-block">
                         <h4>Авторська книга та софт</h4>
-                        <p style="font-weight: 500; color: var(--accent-warm);">📖 «Ключ до клієнта. Інтегративний інструментарій»</p>
+                        <p style="font-weight: 500;">
+                            <a href="#book-klyuch-do-klienta" style="color: var(--accent-warm); text-decoration: none; border-bottom: 1px dashed rgba(226,135,102,0.5);">📖 «Ключ до клієнта. Інтегративний інструментарій» (550 грн)</a>
+                        </p>
                     </div>
 
                     <div class="info-block">
