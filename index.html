@@ -9,11 +9,15 @@
     <meta name="description" content="Кваліфікована психологічна допомога в Рівному. Кризовий психолог Катерина ТАРАСОВА (PsyDoc), військовий психолог, робота з ПТСР та травмою, адаптація ветеранів. Сімейний та дитячий психолог Анастасія Кульчицька. Авторська книга «Ключ до клієнта. Інтегративний інструментарій» та програмне забезпечення PsyMetaStudio для психотерапевтів.">
     <meta name="keywords" content="Катерина Тарасова, PsyDoc, Катерина ТАРАСОВА, психологічна допомога, консультація психолога онлайн, психолог у Рівному, кризовий психолог, військовий психолог, ПТСР, робота з психологічною травмою, сімейний психолог, дитячий психолог, КПТ, EMDR, програма для психолога, PsyMetaStudio, Ключ до клієнта, Інтегративний інструментарій">
     <meta name="author" content="Катерина ТАРАСОВА (PsyDoc) & Анастасія Кульчицька">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://x-psydoc-x.github.io/">
 
     <!-- Open Graph для соцмереж -->
     <meta property="og:title" content="Психологічна допомога в Рівному | Катерина ТАРАСОВА (PsyDoc)">
     <meta property="og:description" content="Професійна психологічна підтримка, кризове консультування, допомога ветеранам, авторська книга «Ключ до клієнта» та цифрові інструменти (PsyMetaStudio) для психотерапевтів.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://x-psydoc-x.github.io/">
+    <meta property="og:image" content="https://x-psydoc-x.github.io/avatar.jpg">
 
     <!-- ФАВІКОН -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
@@ -62,22 +66,32 @@
 
         nav {
             text-align: center;
-            padding: 25px 0;
-            background: rgba(0,0,0,0.2);
+            padding: 18px 16px;
+            background: rgba(0, 0, 0, 0.35);
+            border-bottom: 1px solid var(--border);
             display: flex;
             justify-content: center;
             gap: 20px;
             flex-wrap: wrap;
         }
 
-<nav style="text-align: center; padding: 14px 16px; background: rgba(0,0,0,0.35); display: flex; justify-content: center; flex-wrap: wrap; gap: 18px;">
-    <a href="index.html">Головна</a>
-    <a href="practice.html">Практика</a>
-    <a href="contacts.html">Контакти</a>
-    <a href="resume.html">Резюме</a>
-    <a href="shop.html">Вітрина / Магазин</a>
-</nav>
+        nav a {
+            color: var(--text);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding-bottom: 3px;
+            transition: color 0.25s ease;
+        }
 
+        nav a:hover {
+            color: var(--accent-glow);
+        }
+
+        nav a.active {
+            color: var(--accent-warm);
+            font-weight: 600;
+            border-bottom: 2px solid var(--accent-warm);
         }
 
         header {
@@ -524,11 +538,12 @@
 </head>
 <body>
 
-    <nav>
+    <nav aria-label="Основна навігація">
         <a href="index.html" class="active">Головна</a>
-        <a href="#book-klyuch-do-klienta">Авторська книга</a>
-        <a href="practice.html">Кабінет самодопомоги</a>
-        <a href="contacts.html">Контакти та запис</a>
+        <a href="practice.html">Практика</a>
+        <a href="contacts.html">Контакти</a>
+        <a href="resume.html">Резюме</a>
+        <a href="shop.html">Вітрина / Магазин</a>
     </nav>
 
     <div class="glow-bg"></div>
