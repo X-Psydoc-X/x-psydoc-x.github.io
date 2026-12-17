@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме | Катерина Тарасова (PsyDoc)</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0e1d3b;
+            --navy-mid: #1a315e;
+            --gold: #c9a449;
+            --gold-bright: #e5c46e;
+            --paper: #f7f8fa;
+            --card: #ffffff;
+            --ink: #162033;
+            --muted: #3c485e;
+            --line: #d4dce8;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: #e3e8f0;
+            color: var(--ink);
+            line-height: 1.48;
+            font-size: 13px;
+        }
+
+        /* Навігація сайту */
+        .site-nav {
+            background: var(--navy);
+            padding: 12px 16px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            border-bottom: 2px solid var(--gold);
+        }
+        .site-nav a {
+            color: #dce4f2;
+            text-decoration: none;
+            font-size: 12.5px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            transition: color 0.2s;
+        }
+        .site-nav a:hover,
+        .site-nav a.active {
+            color: var(--gold-bright);
+        }
+
+        .page-wrap {
+            max-width: 1020px;
+            margin: 18px auto 36px;
+            padding: 0 12px;
+        }
+
+        /* ===== ВЕРХНІЙ БАНЕР ===== */
+        .hero-banner {
+            position: relative;
+            background: linear-gradient(125deg, var(--navy) 0%, var(--navy-mid) 58%, #0b162e 100%);
+            border: 2px solid var(--gold);
+            border-radius: 14px;
+            padding: 20px 24px;
+            color: #f8fafc;
+            display: grid;
+            grid-template-columns: auto 116px 1fr auto;
+            align-items: center;
+            gap: 18px;
+            box-shadow: 0 14px 34px rgba(14, 29, 59, 0.28);
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        .hero-banner::before {
+            content: "";
+            position: absolute;
+            inset: 6px;
+            border: 1px solid rgba(229, 196, 110, 0.26);
+            border-radius: 10px;
+            pointer-events: none;
+        }
+
+        .banner-emblem {
+            width: 72px;
+            height: 86px;
+            border: 1.5px solid rgba(229, 196, 110, 0.65);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.03);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1;
+        }
+
+        .banner-photo {
+            width: 112px;
+            height: 128px;
+            border: 2px solid var(--gold-bright);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.05);
+            overflow: hidden;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+        }
+        .banner-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+        }
+        .banner-photo-fallback {
+            display: none;
+            width: 100%;
+            height: 100%;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 6px;
+            color: var(--gold-bright);
+            font-size: 10px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        .banner-photo-fallback span {
+            color: #cbd5e1;
+            font-size: 8.5px;
+            font-weight: 400;
+            margin-top: 4px;
+        }
+
+        .banner-content { z-index: 1; }
+        .banner-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.9px;
+            color: var(--gold-bright);
+            margin-bottom: 4px;
+        }
+        .banner-title {
+            margin: 0 0 5px;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            line-height: 1.15;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+        .banner-subtitle {
+            margin: 0 0 10px;
+            font-size: 12.5px;
+            font-weight: 500;
+            color: #dbe4f3;
+            line-height: 1.45;
+        }
+        .banner-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .banner-pill {
+            font-size: 10.5px;
+            font-weight: 600;
+            color: var(--gold-bright);
+            background: rgba(229, 196, 110, 0.1);
+            border: 1px solid rgba(229, 196, 110, 0.35);
+            padding: 3px 9px;
+            border-radius: 999px;
+        }
+
+        .banner-cta-box {
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 8px;
+            min-width: 195px;
+        }
+        .banner-btn {
+            display: block;
+            text-align: center;
+            background: var(--gold-bright);
+            color: var(--navy);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 12px;
+            padding: 10px 14px;
+            border-radius: 8px;
+            width: 100%;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+        .banner-btn:hover {
+            background: #f5d887;
+            transform: translateY(-1px);
+        }
+        .banner-btn.secondary {
+            background: transparent;
+            color: var(--gold-bright);
+            border: 1.5px solid var(--gold);
+        }
+        .banner-btn.secondary:hover {
+            background: rgba(229, 196, 110, 0.12);
+        }
+        .banner-meta {
+            font-size: 11px;
+            color: #dbe4f3;
+            text-align: right;
+            line-height: 1.45;
+        }
+        .banner-meta a {
+            color: var(--gold-bright);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* ===== АРКУШ РЕЗЮМЕ НИЖЧЕ БАНЕРА ===== */
+        .resume-sheet {
+            background: var(--paper);
+            box-shadow: 0 12px 32px rgba(14, 29, 59, 0.18);
+            border: 1px solid #c3cddc;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .sub-banner {
+            background: #1b2f58;
+            color: #ffffff;
+            padding: 10px 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 11.5px;
+            font-weight: 600;
+            border-bottom: 2px solid var(--gold);
+        }
+        .sub-banner .tg-highlight,
+        .sub-banner a {
+            color: var(--gold-bright);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1.18fr 0.82fr;
+            gap: 16px;
+            padding: 18px 20px;
+        }
+
+        .col { display: flex; flex-direction: column; gap: 15px; }
+
+        .block {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 14px 16px;
+        }
+
+        .block-title {
+            margin: 0 0 10px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid var(--navy);
+            color: var(--navy);
+            font-size: 12.5px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 9px;
+        }
+        .job-header:first-of-type { margin-top: 0; }
+        .job-title { font-weight: 700; color: var(--navy); font-size: 12.5px; }
+        .job-period { font-weight: 700; color: #8a6414; font-size: 11.5px; white-space: nowrap; }
+        .job-org { font-weight: 700; color: var(--muted); font-size: 12px; margin: 2px 0 4px; }
+
+        ul.cv-list {
+            margin: 4px 0 10px;
+            padding-left: 18px;
+            font-size: 12px;
+            color: var(--ink);
+        }
+        ul.cv-list li { margin-bottom: 3.5px; }
+
+        .proj-item, .edu-item, .cert-item {
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed var(--line);
+            font-size: 12px;
+        }
+        .proj-item:last-child, .edu-item:last-child, .cert-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .proj-name, .edu-title, .cert-title {
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 2px;
+        }
+        .cert-archive-link {
+            color: var(--navy);
+            text-decoration: underline;
+            font-size: 11.5px;
+            font-weight: 700;
+            margin-left: 4px;
+        }
+        .cert-archive-link:hover { color: #8a6414; }
+
+        /* Нижній підвал резюме */
+        .bottom-banner {
+            background: var(--navy);
+            color: #eef2f8;
+            padding: 14px 22px;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            align-items: center;
+            gap: 18px;
+            border-top: 3px solid var(--gold);
+            font-size: 11.5px;
+        }
+        .bottom-lines p { margin: 0 0 5px; }
+        .bottom-lines p:last-child { margin-bottom: 0; }
+
+        .qr-link-box {
+            display: block;
+            text-align: center;
+            background: #ffffff;
+            color: var(--navy);
+            padding: 8px;
+            border-radius: 8px;
+            border: 2px solid var(--gold);
+            width: 112px;
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+        .qr-link-box:hover { transform: scale(1.03); }
+        .qr-link-box svg { display: block; margin: 0 auto 4px; width: 78px; height: 78px; }
+        .qr-caption { font-size: 9.5px; font-weight: 700; line-height: 1.2; color: var(--navy); }
+
+        .print-bar {
+            margin: 14px 0 0;
+            text-align: right;
+        }
+        .print-btn {
+            background: var(--navy);
+            color: var(--gold-bright);
+            border: 1px solid var(--gold);
+            padding: 9px 18px;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .print-btn:hover { background: var(--navy-mid); }
+
+        @media (max-width: 900px) {
+            .hero-banner {
+                grid-template-columns: 72px 112px 1fr;
+            }
+            .banner-cta-box {
+                grid-column: 1 / -1;
+                align-items: stretch;
+                border-top: 1px solid rgba(255, 255, 255, 0.12);
+                padding-top: 12px;
+            }
+            .banner-meta { text-align: center; }
+            .main-grid {
+                grid-template-columns: 1fr;
+                padding: 14px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero-banner {
+                grid-template-columns: 1fr;
+                text-align: center;
+                padding: 18px 16px;
+            }
+            .banner-emblem, .banner-photo { margin: 0 auto; }
+            .banner-pills { justify-content: center; }
+            .banner-title { font-size: 21px; }
+            .bottom-banner {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .qr-link-box { margin: 0 auto; }
+        }
+
+        @media print {
+            body { background: #ffffff; font-size: 11px; }
+            .site-nav, .print-bar { display: none; }
+            .page-wrap { margin: 0; padding: 0; max-width: 100%; }
+            .hero-banner, .resume-sheet { box-shadow: none; border-radius: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="site-nav">
+        <a href="index.html">Головна</a>
+        <a href="practice.html">Практика</a>
+        <a href="resume.html" class="active">Резюме</a>
+        <a href="shop.html">Вітрина / Магазин</a>
+    </nav>
+
+    <div class="page-wrap">
+
+        <!-- БАНЕР -->
+        <header class="hero-banner" role="banner">
+            <div class="banner-emblem" aria-label="Символ">
+                <svg viewBox="0 0 100 120" width="50" height="62" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 8V112" stroke="#e5c46e" stroke-width="7" stroke-linecap="round"/>
+                    <path d="M50 8C38 24 34 45 36 74C37 88 42 96 50 98C58 96 63 88 64 74C66 45 62 24 50 8Z" stroke="#e5c46e" stroke-width="6" stroke-linejoin="round"/>
+                    <path d="M18 28C16 56 22 80 38 92" stroke="#e5c46e" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M82 28C84 56 78 80 62 92" stroke="#e5c46e" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M12 34L18 25L25 33" stroke="#e5c46e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M88 34L82 25L75 33" stroke="#e5c46e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M31 96H69" stroke="#e5c46e" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+            </div>
+
+            <div class="banner-photo">
+                <img src="avatar.jpg" alt="Катерина Тарасова" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="banner-photo-fallback">
+                    <span>ФОТО</span>
+                    <span>avatar.jpg</span>
+                </div>
+            </div>
+
+            <div class="banner-content">
+                <div class="banner-kicker">PsyDoc · м. Рівне · Очно та онлайн</div>
+                <h1 class="banner-title">Катерина Тарасова</h1>
+                <p class="banner-subtitle">Кризовий психолог · Ветеранка війни (УБД) · Авторка курсів, книг та МАК · Розробниця</p>
+                <div class="banner-pills">
+                    <span class="banner-pill">Інтегративний підхід</span>
+                    <span class="banner-pill">«Від фронту до дому»</span>
+                    <span class="banner-pill">15+ колод МАК</span>
+                    <span class="banner-pill">Python / Софт</span>
+                </div>
+            </div>
+
+            <div class="banner-cta-box">
+                <a class="banner-btn" href="https://t.me/x_psydoc_x" target="_blank" rel="noopener noreferrer">Написати в Telegram</a>
+                <a class="banner-btn secondary" href="https://drive.google.com/drive/folders/1N3Z0gxNIm2DoTh3ny2qMu5FOGIKSLNNX?usp=drive_link" target="_blank" rel="noopener noreferrer">Дипломи та сертифікати ↗</a>
+                <div class="banner-meta">
+                    <a href="tel:+380635110069">+380 63 511 00 69</a> · <a href="tel:+380977836554">+380 97 783 65 54</a><br>
+                    <a href="mailto:x.psydoc.x@gmail.com">x.psydoc.x@gmail.com</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- РЕЗЮМЕ -->
+        <div class="resume-sheet">
+            <div class="sub-banner">
+                <div>Практична психологиня (інтегративний підхід) · Травмотерапевтка · Ветеранка (УБД) · Авторка · Розробниця</div>
+                <div class="tg-highlight">Telegram: <a href="https://t.me/x_psydoc_x" target="_blank" rel="noopener noreferrer">@x_psydoc_x</a></div>
+            </div>
+
+            <main class="main-grid">
+                <!-- ЛІВА КОЛОНКА -->
+                <div class="col">
+                    <section class="block">
+                        <h2 class="block-title">◆ ДОСВІД РОБОТИ</h2>
+
+                        <div class="job-header">
+                            <span class="job-title">Психосоціальна консультантка, тренерка</span>
+                            <span class="job-period">08.2025 - 31.12.2026</span>
+                        </div>
+                        <div class="job-org">Рівненська обласна організація ТЧХУ</div>
+                        <ul class="cv-list">
+                            <li>Щодня 2–3 психоедукації (Пн–Чт; Пт — методичний день) + безоплатні консультації для населення в будні.</li>
+                            <li>Авторка й ведуча циклу «Від фронту до дому», груп підтримки та чергувань у ЗШР на евакуаційних потягах.</li>
+                            <li>Тренінги з етики комунікації з ветеранами для міжнародних делегацій (Німецький ЧХ) і воркшопи команд ПСП.</li>
+                        </ul>
+
+                        <div class="job-header">
+                            <span class="job-title">Практична психологиня, засновниця PsyDoc</span>
+                            <span class="job-period">02.2014 - дотепер</span>
+                        </div>
+                        <div class="job-org">Приватна практика (Рівне / онлайн)</div>
+                        <ul class="cv-list">
+                            <li>Приватні консультації у вихідні (Сб–Нд): ПТСР, травма, втрата, тривога, депресія, вікові кризи.</li>
+                            <li>Створення авторських психоедукацій, книг, колод МАК і цифрового інструментарію для психологів.</li>
+                        </ul>
+
+                        <div class="job-header">
+                            <span class="job-title">Старша бойова медикиня, ТВО військового психолога</span>
+                            <span class="job-period">11.2022 - 02.2025</span>
+                        </div>
+                        <div class="job-org">Збройні Сили України · Ветеранка війни (УБД)</div>
+                        <ul class="cv-list">
+                            <li>Домедична й перша психологічна допомога в бойових умовах, стабілізація гострих станів, профілактика ПТСР.</li>
+                            <li>Правовий і кадровий супровід, CRM, зв'язок (перепрошивка, ПЗ «Гном»), кібербезпека, Python, SEO.</li>
+                        </ul>
+
+                        <div class="job-header">
+                            <span class="job-title">Психологиня — Кримінально-виконавча інспекція</span>
+                            <span class="job-period">Попередній досвід</span>
+                        </div>
+                        <ul class="cv-list">
+                            <li>Психодіагностика, консультування й корекція для соціальної реінтеграції та профілактики рецидивів.</li>
+                        </ul>
+                    </section>
+
+                    <section class="block">
+                        <h2 class="block-title">◆ АВТОРСТВО, ПСИХОЕДУКАЦІЇ ТА ВОЛОНТЕРСТВО</h2>
+                        <ul class="cv-list">
+                            <li><b>Книга «Ключ до клієнта: Інтегративний інструментарій» (2026):</b> 185 стор. (40+ підходів, 74 протоколи, 270 технік, тест «ПсихоКомпас»); 15-томна енциклопедія-роман «Дияволіада».</li>
+                            <li><b>Психоедукації й МАК:</b> 4-томні «Психоедукаційні вправи», курси «Від фронту до дому», «Психотерапевтичний конструктор» і «Психотерапевтичний код», 15+ колод МАК.</li>
+                            <li><b>Активізм і наука:</b> волонтерка ЗШР ТЧХУ, безоплатні групи підтримки; усна доповідь НАМН/ХНУ ім. Каразіна (25 балів БПР, 2025); <b>2 місце</b> в олімпіаді із загальної психології.</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <!-- ПРАВА КОЛОНКА -->
+                <div class="col">
+                    <section class="block">
+                        <h2 class="block-title">◆ ІТ-ПРОЄКТИ (4)</h2>
+
+                        <div class="proj-item">
+                            <div class="proj-name">ProCutter AI (Windows) · Python, FFmpeg, OpenCV</div>
+                            <div>Автонарізка відео, Telea Inpainting, Hardware ID ліцензування.</div>
+                        </div>
+
+                        <div class="proj-item">
+                            <div class="proj-name">PsyMetaStudio Client Edition · Windows софт</div>
+                            <div>Автономна програма для психологів із релізом на сайті PsyDoc.</div>
+                        </div>
+
+                        <div class="proj-item">
+                            <div class="proj-name">AI Job Hunter v2.0 · FastAPI, PostgreSQL, AI</div>
+                            <div>Full-stack автопошук і AI-скоринг проєктів + Telegram-бот.</div>
+                        </div>
+
+                        <div class="proj-item">
+                            <div class="proj-name">Сайт x-psydoc-x.github.io · HTML/CSS, SEO</div>
+                            <div>Вітрина практики, книг і софту; Search Console, sitemap.xml.</div>
+                        </div>
+                    </section>
+
+                    <section class="block">
+                        <h2 class="block-title">◆ ОСВІТА (4 ДИПЛОМИ)</h2>
+
+                        <div class="edu-item">
+                            <div class="edu-title">Практичний психолог (Спеціаліст + Бакалавр), РІ ВМУРоЛ «Україна» (2010–2014).</div>
+                        </div>
+
+                        <div class="edu-item">
+                            <div class="edu-title">Філолог, вчитель заруб. літ. та англ. (пед.-гуманіт. диплом), МЕГУ (2014–2016).</div>
+                        </div>
+
+                        <div class="edu-item">
+                            <div class="edu-title">Юрист (Мол. спеціаліст), РІ ВМУРоЛ «Україна» (2007–2010).</div>
+                        </div>
+                    </section>
+
+                    <section class="block">
+                        <h2 class="block-title">
+                            ◆ СЕРТИФІКАТИ (57 · 2009–2026) ·
+                            <a class="cert-archive-link" href="https://drive.google.com/drive/folders/1N3Z0gxNIm2DoTh3ny2qMu5FOGIKSLNNX?usp=drive_link" target="_blank" rel="noopener noreferrer">Архів ↗</a>
+                        </h2>
+
+                        <div class="cert-item">
+                            <div class="cert-title">VeLa (США-Україна): стійкість громад (7 год) та зіні-арт (4 год, 2026); суїцидологія (2024).</div>
+                        </div>
+
+                        <div class="cert-item">
+                            <div class="cert-title">КПТ і травма: УАКПТ ЗСУ (31 год), UpPro (24 год), TRiM, WJR + супервізія (46 год), «Фасилітатор груп» (30 год), «Сила Повернення» (18 год).</div>
+                        </div>
+
+                        <div class="cert-item">
+                            <div class="cert-title">Суміжні: ВАПМ, УВМА, такмед-інструктор (18 год), ППД, Школа тренерів, Python, інфобезпека.</div>
+                        </div>
+                    </section>
+                </div>
+            </main>
+
+            <!-- НИЖНІЙ ПІДВАЛ -->
+            <footer class="bottom-banner">
+                <div class="bottom-lines">
+                    <p><b>Психологія та ПСП:</b> КПТ низької інтенсивності · TRiM · ПТСР і травма · ППД · суїцидопревенція · арт-терапія · МАК · фасилітація груп</p>
+                    <p><b>ІТ і цифрові:</b> Python · FastAPI · OpenCV · FFmpeg · HTML/CSS · CRM · SEO · кібербезпека · ПЗ «Гном» &nbsp;|&nbsp; <b>Мови:</b> Українська (вільно)</p>
+                </div>
+
+                <a class="qr-link-box" href="https://drive.google.com/drive/folders/1N3Z0gxNIm2DoTh3ny2qMu5FOGIKSLNNX?usp=drive_link" target="_blank" rel="noopener noreferrer" title="Відкрити папку з дипломами та сертифікатами на Google Диску">
+                    <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" aria-label="Дипломи та сертифікати">
+                        <rect width="80" height="80" fill="#ffffff"/>
+                        <rect x="4" y="4" width="22" height="22" fill="#0e1d3b"/>
+                        <rect x="8" y="8" width="14" height="14" fill="#ffffff"/>
+                        <rect x="11" y="11" width="8" height="8" fill="#0e1d3b"/>
+                        <rect x="54" y="4" width="22" height="22" fill="#0e1d3b"/>
+                        <rect x="58" y="8" width="14" height="14" fill="#ffffff"/>
+                        <rect x="61" y="11" width="8" height="8" fill="#0e1d3b"/>
+                        <rect x="4" y="54" width="22" height="22" fill="#0e1d3b"/>
+                        <rect x="8" y="58" width="14" height="14" fill="#ffffff"/>
+                        <rect x="11" y="61" width="8" height="8" fill="#0e1d3b"/>
+                        <rect x="30" y="6" width="8" height="8" fill="#0e1d3b"/>
+                        <rect x="42" y="8" width="8" height="12" fill="#0e1d3b"/>
+                        <rect x="30" y="18" width="10" height="8" fill="#0e1d3b"/>
+                        <rect x="6" y="30" width="14" height="6" fill="#0e1d3b"/>
+                        <rect x="24" y="30" width="8" height="10" fill="#0e1d3b"/>
+                        <rect x="38" y="28" width="12" height="8" fill="#0e1d3b"/>
+                        <rect x="54" y="30" width="8" height="12" fill="#0e1d3b"/>
+                        <rect x="66" y="30" width="10" height="8" fill="#0e1d3b"/>
+                        <rect x="30" y="44" width="10" height="10" fill="#0e1d3b"/>
+                        <rect x="44" y="44" width="14" height="8" fill="#0e1d3b"/>
+                        <rect x="62" y="44" width="14" height="10" fill="#0e1d3b"/>
+                        <rect x="30" y="58" width="12" height="18" fill="#0e1d3b"/>
+                        <rect x="46" y="58" width="10" height="10" fill="#0e1d3b"/>
+                        <rect x="58" y="60" width="18" height="16" fill="#0e1d3b"/>
+                    </svg>
+                    <div class="qr-caption">Дипломи та сертифікати ↗</div>
+                </a>
+            </footer>
+        </div>
+
+        <div class="print-bar">
+            <button class="print-btn" onclick="window.print()">Зберегти в PDF / Друк</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
