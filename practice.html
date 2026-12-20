@@ -2,7 +2,7 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO-ОПТИМІЗАЦІЯ ТА АВТОРСТВО (UK + RU) -->
     <title>Кабінет психологічної самодопомоги онлайн — вправи від тривоги та стресу | PsyDoc</title>
@@ -32,16 +32,33 @@
     <meta name="twitter:description" content="Дихальні вправи 4-4-4-4, заземлення 5-4-3-2-1, когнітивні тренажери та алгоритми підтримки дітей.">
     <meta name="twitter:image" content="https://x-psydoc-x.github.io/avatar.jpg">
 
-    <!-- Красивий психологічний значок у адресній стрічці -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%239bc4b1' stroke-width='2'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23131c18'/%3E%3Cpath d='M16 6C16 6 23 13 23 18C23 21.8 19.8 25 16 25C12.2 25 9 21.8 9 18C9 13 16 6 16 6Z' fill='%239bc4b1' fill-opacity='0.25'/%3E%3Cpath d='M16 13C16 13 20 17 20 20C20 22.2 18.2 24 16 24C13.8 24 12 22.2 12 20C12 17 16 13 16 13Z' fill='%23e08967' stroke='%23e08967'/%3E%3C/svg%3E">
-    
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23d4af37' stroke-width='2'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23070d0b'/%3E%3Cpath d='M16 6C16 6 23 13 23 18C23 21.8 19.8 25 16 25C12.2 25 9 21.8 9 18C9 13 16 6 16 6Z' fill='%239bc4b1' fill-opacity='0.28' stroke='%239bc4b1'/%3E%3Cpath d='M16 13C16 13 20 17 20 20C20 22.2 18.2 24 16 24C13.8 24 12 22.2 12 20C12 17 16 13 16 13Z' fill='%23d4af37' stroke='%23d4af37'/%3E%3C/svg%3E">
+
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="theme.css">
 
     <!-- МІКРОРОЗМІТКА SCHEMA.ORG (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Головна",
+              "item": "https://x-psydoc-x.github.io/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Самодопомога",
+              "item": "https://x-psydoc-x.github.io/practice.html"
+            }
+          ]
+        },
         {
           "@type": "WebPage",
           "@id": "https://x-psydoc-x.github.io/practice.html#webpage",
@@ -91,85 +108,39 @@
       ]
     }
     </script>
-    
+
     <style>
-        :root {
-            --bg-deep: #070c0a;
-            --bg-surface: #101714;
-            --border-soft: rgba(255, 255, 255, 0.05);
-            --text-main: #f3f7f5;
-            --text-muted: #8ea097;
-            --accent-sage: #9bc4b1;
-            --accent-terracotta: #d9815b;
-            --accent-emerald: #39b563;
-            --sos-pulse: #e15252;
-            --btn-active: #223029;
-        }
-
-        * {
-            box-sizing: border-box;
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        body {
-            font-family: 'Montserrat', sans-serif;
-            background-color: var(--bg-deep);
-            color: var(--text-main);
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* Навігація сайту */
-        nav {
-            text-align: center;
-            padding: 14px 16px;
-            background: rgba(0, 0, 0, 0.35);
-            border-bottom: 1px solid var(--border-soft);
-            display: flex;
-            justify-content: center;
-            gap: 10px 18px;
-            flex-wrap: wrap;
-        }
-
-        nav a {
-            color: var(--text-main);
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.9rem;
-            padding-bottom: 3px;
-            transition: color 0.3s;
-        }
-
-        nav a:hover {
-            color: var(--accent-sage);
-        }
-
-        nav a.active {
-            color: var(--accent-terracotta);
-            font-weight: 600;
-            border-bottom: 2px solid var(--accent-terracotta);
-        }
-
         .container {
-            max-width: 680px;
+            max-width: 740px;
             margin: 0 auto;
-            padding: 24px 16px 64px;
+            padding: 26px 16px 96px;
         }
 
         .main-header {
             text-align: center;
-            margin-bottom: 35px;
-            margin-top: 15px;
+            margin-bottom: 24px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 14px;
+            border-radius: 999px;
+            background: var(--gold-soft);
+            border: 1px solid var(--gold-border);
+            color: var(--gold-bright);
+            font-size: 0.77rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            margin-bottom: 12px;
         }
 
         .main-header h1 {
-            font-size: 1.8rem;
+            font-size: clamp(1.5rem, 3.8vw, 2.05rem);
             font-weight: 700;
             margin: 0 0 10px;
-            letter-spacing: -0.5px;
-            background: linear-gradient(135deg, var(--text-main) 30%, var(--accent-sage) 100%);
+            letter-spacing: -0.3px;
+            background: linear-gradient(135deg, var(--text-main) 25%, var(--gold-bright) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -178,18 +149,32 @@
             color: var(--text-muted);
             font-size: 0.9rem;
             margin: 0 auto;
-            font-weight: 400;
-            max-width: 520px;
-            line-height: 1.5;
+            max-width: 580px;
+            line-height: 1.55;
+        }
+
+        /* Швидкі переходи до інших інструментів */
+        .quick-tools-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 26px;
+        }
+
+        .quick-tools-bar .cta-btn {
+            flex: 0 1 auto;
+            padding: 10px 18px;
+            font-size: 0.83rem;
         }
 
         .section-title {
-            font-size: 1.15rem;
+            font-size: 1.08rem;
             font-weight: 700;
-            color: var(--accent-sage);
-            margin: 40px 0 15px;
-            padding-bottom: 6px;
-            border-bottom: 1px solid var(--border-soft);
+            color: var(--gold-bright);
+            margin: 36px 0 14px;
+            padding-bottom: 7px;
+            border-bottom: 1px solid var(--gold-border);
             text-transform: uppercase;
             letter-spacing: 0.5px;
         }
@@ -198,15 +183,20 @@
             background-color: var(--bg-surface);
             border: 1px solid var(--border-soft);
             border-radius: 20px;
-            padding: 20px;
+            padding: 22px;
             margin-bottom: 16px;
-            transition: transform 0.2s, border-color 0.2s;
+            transition: border-color 0.2s;
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+        }
+
+        .card:hover {
+            border-color: rgba(212, 175, 55, 0.28);
         }
 
         .card h3 {
             margin: 0 0 10px;
             font-weight: 600;
-            font-size: 1.1rem;
+            font-size: 1.08rem;
             color: var(--text-main);
             display: flex;
             align-items: center;
@@ -217,14 +207,13 @@
             margin: 0 0 16px;
             font-size: 0.88rem;
             color: var(--text-muted);
-            font-weight: 400;
-            line-height: 1.5;
+            line-height: 1.55;
         }
 
         .btn {
             background-color: rgba(255, 255, 255, 0.04);
             color: var(--text-main);
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--sage-border);
             padding: 12px 24px;
             border-radius: 30px;
             cursor: pointer;
@@ -240,20 +229,23 @@
             min-height: 48px;
         }
 
+        .btn:hover {
+            background-color: var(--sage-soft);
+            border-color: var(--sage);
+        }
+
         .btn:active {
-            background-color: var(--btn-active);
             transform: scale(0.98);
         }
 
         .btn-primary {
-            background-color: var(--accent-terracotta);
-            color: var(--bg-deep);
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-bright) 100%);
+            color: #09100d;
             border: none;
         }
 
-        .btn-primary:active {
-            background-color: #c56f4a;
-            color: var(--bg-deep);
+        .btn-primary:hover {
+            filter: brightness(1.06);
         }
 
         .breath-container {
@@ -264,7 +256,7 @@
         .breath-circle {
             width: 150px;
             height: 150px;
-            border: 3px solid var(--sos-pulse);
+            border: 3px solid var(--danger);
             border-radius: 50%;
             margin: 25px auto;
             display: flex;
@@ -273,8 +265,8 @@
             font-weight: 700;
             font-size: 1.1rem;
             color: var(--text-main);
-            background: rgba(225, 82, 82, 0.05);
-            box-shadow: 0 0 20px rgba(225, 82, 82, 0.15);
+            background: rgba(225, 82, 82, 0.06);
+            box-shadow: 0 0 22px rgba(225, 82, 82, 0.16);
             transition: transform 4s ease-in-out, background-color 4s ease-in-out, border-color 4s ease-in-out;
         }
 
@@ -290,16 +282,16 @@
             gap: 12px;
             padding: 12px;
             border-radius: 12px;
-            background: rgba(255, 255, 255, 0.02);
+            background: rgba(255, 255, 255, 0.025);
             margin-bottom: 8px;
             font-size: 0.9rem;
             cursor: pointer;
-            border-left: 4px solid var(--accent-sage);
+            border-left: 4px solid var(--sage);
             transition: all 0.2s ease;
         }
 
         .sensory-item.checked {
-            opacity: 0.4;
+            opacity: 0.42;
             text-decoration: line-through;
             border-left-color: rgba(255, 255, 255, 0.2);
             background: rgba(0, 0, 0, 0.2);
@@ -309,7 +301,7 @@
             width: 20px;
             height: 20px;
             border-radius: 4px;
-            border: 2px solid var(--accent-sage);
+            border: 2px solid var(--sage);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -318,7 +310,7 @@
 
         .sensory-item.checked .sensory-checkbox::after {
             content: "✓";
-            color: var(--accent-sage);
+            color: var(--gold-bright);
             font-size: 0.8rem;
             font-weight: bold;
         }
@@ -330,8 +322,8 @@
         }
 
         .card-inner {
-            background: linear-gradient(135deg, #16221c 0%, #203129 100%);
-            border: 1px solid var(--accent-sage);
+            background: linear-gradient(135deg, #13201b 0%, #1c2e26 100%);
+            border: 1px solid var(--gold-border);
             border-radius: 16px;
             padding: 24px;
             text-align: center;
@@ -343,7 +335,7 @@
             font-weight: 500;
             line-height: 1.6;
             color: var(--text-main);
-            box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
             transform: scale(0.96);
             opacity: 0.9;
             transition: transform 0.35s ease, opacity 0.35s ease;
@@ -354,14 +346,12 @@
             opacity: 1;
         }
 
-        .slider-wrapper {
-            margin: 20px 0 10px;
-        }
+        .slider-wrapper { margin: 20px 0 10px; }
 
         .range-slider {
             width: 100%;
             -webkit-appearance: none;
-            background: rgba(255, 255, 255, 0.08);
+            background: rgba(255, 255, 255, 0.1);
             height: 8px;
             border-radius: 4px;
             outline: none;
@@ -372,20 +362,18 @@
             width: 26px;
             height: 26px;
             border-radius: 50%;
-            background: var(--accent-terracotta);
+            background: var(--gold);
             cursor: pointer;
-            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
             transition: transform 0.1s;
         }
 
-        .range-slider::-webkit-slider-thumb:active {
-            transform: scale(1.2);
-        }
+        .range-slider::-webkit-slider-thumb:active { transform: scale(1.18); }
 
         .slider-labels {
             display: flex;
             justify-content: space-between;
-            font-size: 0.75rem;
+            font-size: 0.76rem;
             color: var(--text-muted);
             margin-top: 10px;
         }
@@ -393,11 +381,11 @@
         .zsuv-result {
             margin-top: 15px;
             padding: 14px;
-            background: rgba(217, 129, 91, 0.08);
+            background: var(--gold-soft);
             border-radius: 12px;
             font-size: 0.9rem;
             font-weight: 500;
-            border: 1px dashed var(--accent-terracotta);
+            border: 1px dashed var(--gold-border);
             text-align: center;
             line-height: 1.5;
         }
@@ -416,27 +404,24 @@
             width: 20px;
             height: 20px;
             margin-top: 1px;
-            accent-color: var(--accent-sage);
+            accent-color: var(--gold);
             flex-shrink: 0;
         }
 
         .input-field {
             width: 100%;
-            background: rgba(255, 255, 255, 0.02);
+            background: rgba(255, 255, 255, 0.03);
             border: 1px solid var(--border-soft);
             padding: 14px;
             border-radius: 12px;
             color: var(--text-main);
             font-family: inherit;
             font-size: 0.9rem;
-            box-sizing: border-box;
             margin-bottom: 12px;
             outline: none;
         }
 
-        .input-field:focus {
-            border-color: var(--accent-sage);
-        }
+        .input-field:focus { border-color: var(--gold); }
 
         .anchor-wall {
             display: flex;
@@ -446,8 +431,8 @@
         }
 
         .anchor-tag {
-            background: rgba(155, 196, 177, 0.1);
-            border: 1px solid rgba(155, 196, 177, 0.3);
+            background: var(--sage-soft);
+            border: 1px solid var(--sage-border);
             padding: 8px 14px;
             border-radius: 20px;
             font-size: 0.85rem;
@@ -459,7 +444,7 @@
 
         .anchor-tag span {
             cursor: pointer;
-            color: var(--accent-terracotta);
+            color: var(--gold-bright);
             font-weight: bold;
         }
 
@@ -470,7 +455,7 @@
 
         .stroop-zone {
             text-align: center;
-            background: rgba(0, 0, 0, 0.2);
+            background: rgba(0, 0, 0, 0.22);
             padding: 20px 15px;
             border-radius: 16px;
             border: 1px solid var(--border-soft);
@@ -481,7 +466,7 @@
             font-weight: 700;
             margin-bottom: 20px;
             letter-spacing: 1px;
-            text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
         }
 
         .stroop-btns {
@@ -495,7 +480,7 @@
             border-radius: 12px;
             margin-bottom: 8px;
             overflow: hidden;
-            background: rgba(255,255,255,0.01);
+            background: rgba(255, 255, 255, 0.015);
         }
 
         .accordion-header {
@@ -511,12 +496,12 @@
 
         .accordion-content {
             padding: 16px;
-            background: rgba(0, 0, 0, 0.15);
+            background: rgba(0, 0, 0, 0.18);
             font-size: 0.88rem;
             color: var(--text-muted);
             border-top: 1px solid var(--border-soft);
             display: none;
-            line-height: 1.5;
+            line-height: 1.55;
         }
 
         .table-responsive {
@@ -541,22 +526,20 @@
         }
 
         .styled-table th {
-            background: rgba(155, 196, 177, 0.05);
-            color: var(--accent-sage);
+            background: var(--gold-soft);
+            color: var(--gold-bright);
             font-weight: 600;
         }
 
-        .styled-table tr:last-child td {
-            border-bottom: none;
-        }
+        .styled-table tr:last-child td { border-bottom: none; }
 
         .memo-box {
-            background: linear-gradient(135deg, #0e1613 0%, #17241f 100%);
-            border: 2px dashed rgba(155, 196, 177, 0.3);
+            background: linear-gradient(135deg, #0d1613 0%, #172620 100%);
+            border: 2px dashed var(--gold-border);
             border-radius: 20px;
             padding: 24px;
             position: relative;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
         }
 
         .memo-box ol {
@@ -566,106 +549,48 @@
             color: var(--text-main);
         }
 
-        .memo-box li {
-            margin-bottom: 10px;
-            line-height: 1.6;
-        }
-
-        .memo-box li b {
-            color: var(--accent-sage);
-        }
+        .memo-box li { margin-bottom: 10px; line-height: 1.6; }
+        .memo-box li b { color: var(--sage); }
 
         .memo-footer {
             margin-top: 20px;
             padding-top: 15px;
-            border-top: 1px dashed rgba(255, 255, 255, 0.1);
-        }
-
-        .ru-summary {
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid var(--border-soft);
-            border-radius: 16px;
-            padding: 16px 20px;
-            margin-top: 28px;
-            font-size: 0.86rem;
-            color: var(--text-muted);
-        }
-
-        .ru-summary summary {
-            cursor: pointer;
-            color: var(--accent-sage);
-            font-weight: 500;
-        }
-
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 12px 18px;
-            margin-top: 32px;
-            padding-top: 22px;
-            border-top: 1px solid var(--border-soft);
-        }
-
-        .footer-links a {
-            color: var(--text-muted);
-            text-decoration: underline;
-            font-size: 0.86rem;
-            transition: color 0.2s ease;
-        }
-
-        .footer-links a:hover {
-            color: var(--accent-sage);
-        }
-
-        .copyright {
-            text-align: center;
-            margin-top: 14px;
-            font-size: 0.84rem;
-            color: var(--text-muted);
-            opacity: 0.8;
+            border-top: 1px dashed rgba(255, 255, 255, 0.12);
         }
 
         @media (max-width: 600px) {
-            .main-header h1 {
-                font-size: 1.55rem;
-            }
-            .card {
-                padding: 16px;
-                border-radius: 16px;
-            }
-            .stroop-word {
-                font-size: 1.7rem;
-            }
-            .btn {
-                font-size: 0.85rem;
-                padding: 10px 16px;
-            }
-            .memo-box {
-                padding: 18px;
-            }
+            .card { padding: 16px; border-radius: 16px; }
+            .stroop-word { font-size: 1.7rem; }
+            .btn { font-size: 0.85rem; padding: 10px 16px; }
+            .memo-box { padding: 18px; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Навігація -->
-    <nav aria-label="Основна навігація">
+    <nav class="top-nav" aria-label="Головна навігація">
         <a href="index.html">Головна</a>
         <a href="resume.html">Резюме</a>
         <a href="practice.html" class="active">Самодопомога</a>
         <a href="ai-help.html">AI-самодопомога</a>
+        <a href="tests.html">Тести</a>
         <a href="courses.html">Курси</a>
         <a href="shop.html">Магазин</a>
         <a href="contacts.html">Контакти</a>
     </nav>
 
     <div class="container">
-        
+
         <header class="main-header">
+            <span class="badge">Інтерактивні техніки · Безкоштовно 24/7</span>
             <h1>Кабінет психологічної самодопомоги — практичні вправи для емоційної стабілізації</h1>
-            <p>Практичні техніки заземлення, дихальні вправи від тривоги та професійна психологічна самодопомога онлайн. Ефективні інструменти для відновлення емоційної рівноваги, зняття напруження та підтримки під час стресу і кризових ситуацій.</p>
+            <p>Практичні техніки заземлення, дихальні вправи від тривоги та професійна психологічна самодопомога онлайн. Ефективні інструменти для відновлення емоційної рівноваги під час стресу і кризових ситуацій.</p>
         </header>
+
+        <div class="quick-tools-bar">
+            <a href="tests.html" class="cta-btn cta-gold">📋 Пройти 13 тестів онлайн</a>
+            <a href="ai-help.html" class="cta-btn cta-sage">🤖 Відкрити AI-помічника</a>
+        </div>
 
         <!-- 1. ЕКСТРЕНА САМОДОПОМОГА -->
         <h2 class="section-title">1. Екстрена самодопомога та панічні стани</h2>
@@ -678,7 +603,7 @@
                 <button class="btn btn-primary" id="startBreathBtn">Почати вправу</button>
                 <div id="breathBox" style="display:none;">
                     <div class="breath-circle" id="breathCircle">Запуск...</div>
-                    <p id="breathText" style="font-size:0.85rem; color:var(--accent-sage); min-height: 38px; margin: 10px 0;"></p>
+                    <p id="breathText" style="font-size:0.85rem; color:var(--sage); min-height: 38px; margin: 10px 0;"></p>
                     <button class="btn" style="margin-top:5px;" id="stopBreathBtn">Зупинити</button>
                 </div>
             </div>
@@ -716,11 +641,10 @@
         <div class="card">
             <h3>🦋 Обійми метелика</h3>
             <p>Схрестіть руки на грудях. Легко й по черзі постукуйте долонями по плечах (ліве плече, праве плече), імітуючи помах крил метелика для зняття гострого напруження.</p>
-            <div style="background: rgba(0,0,0,0.2); padding: 14px; border-radius: 12px; font-size: 0.85rem; border-left: 3px solid var(--accent-terracotta);">
+            <div style="background: rgba(0,0,0,0.22); padding: 14px; border-radius: 12px; font-size: 0.85rem; border-left: 3px solid var(--gold);">
                 🧠 <b>Когнітивне завдання:</b> Поки стукаєте по плечах у ритмі пульсу, згадайте і назвіть <b>5 міст України у зворотному алфавітному порядку</b>.
             </div>
         </div>
-
 
         <!-- 2. РОБОТА ЗІ СТАНОМ -->
         <h2 class="section-title">2. Робота зі станом та емоційна стійкість</h2>
@@ -743,7 +667,7 @@
                 <input type="range" min="1" max="10" value="5" class="range-slider" id="zsuvSlider">
                 <div class="slider-labels">
                     <span>1 (Спокій)</span>
-                    <span style="font-weight:700; color:var(--accent-terracotta);" id="sliderValDisplay">Поточний рівень: 5</span>
+                    <span style="font-weight:700; color:var(--gold-bright);" id="sliderValDisplay">Поточний рівень: 5</span>
                     <span>10 (Паніка)</span>
                 </div>
             </div>
@@ -754,7 +678,7 @@
         <div class="card">
             <h3>💊 Аптечка для думок</h3>
             <p>Позначте пункти, які ви спостерігаєте у себе прямо зараз, для діагностики стану та зниження тривожності:</p>
-            
+
             <label class="check-item">
                 <input type="checkbox" id="q1">
                 <span>Я спала менше ніж 5 годин за останню добу</span>
@@ -765,13 +689,12 @@
             </label>
             <label class="check-item">
                 <input type="checkbox" id="q3">
-                <span>Я відчуваю фізичний затиск у грудях чи "грудку" в горлі</span>
+                <span>Я відчуваю фізичний затиск у грудях чи «грудку» в горлі</span>
             </label>
 
             <button class="btn" id="getAptekaBtn">Отримати рекомендацію</button>
             <div id="aptekaResult" class="zsuv-result" style="display:none; text-align:left;"></div>
         </div>
-
 
         <!-- 3. КОГНІТИВНА РЕГУЛЯЦІЯ -->
         <h2 class="section-title">3. Когнітивна регуляція та психологічна стабілізація</h2>
@@ -792,7 +715,7 @@
         <div class="card">
             <h3>⚓ Мій якір (Стіна ресурсів)</h3>
             <p>Впишіть те, що дарує Вам спокій та відновлює внутрішні ресурси:</p>
-            <input type="text" class="input-field" id="anchorInput" placeholder="Наприклад: Обійми доньки, мій пес, гарячий чай...">
+            <input type="text" class="input-field" id="anchorInput" placeholder="Наприклад: Обійми дитини, мій пес, гарячий чай...">
             <button class="btn" id="addAnchorBtn">Прикріпити якір</button>
             <div class="anchor-wall" id="anchorWall"></div>
         </div>
@@ -805,7 +728,6 @@
             <div id="countTaskResult" class="zsuv-result" style="display:none;"></div>
         </div>
 
-
         <!-- 4. ТРЕНАЖЕРИ УВАГИ -->
         <h2 class="section-title">4. Психологічні вправи онлайн та тренажери уваги</h2>
 
@@ -814,7 +736,7 @@
             <h3>🎨 Тренажер «Без Ілюзій»</h3>
             <p>Швидко натискайте на кнопки, що відповідають <b>КОЛЬОРУ ШРИФТУ</b>, а не написаному слову (ефект Струпа).</p>
             <div class="stroop-zone">
-                <div id="stroopScore" style="font-size:0.8rem; color:var(--accent-sage); margin-bottom:8px; font-weight:600;">Успішних кліків поспіль: 0</div>
+                <div id="stroopScore" style="font-size:0.8rem; color:var(--sage); margin-bottom:8px; font-weight:600;">Успішних кліків поспіль: 0</div>
                 <div class="stroop-word" id="stroopWord">ЧЕРВОНИЙ</div>
                 <div class="stroop-btns">
                     <button class="btn" id="sBtn0">Червоний</button>
@@ -852,7 +774,6 @@
             <div id="routeResult" class="zsuv-result" style="display:none; font-size:1.3rem; font-weight:700; letter-spacing:6px;"></div>
         </div>
 
-
         <!-- 5. ДИТЯЧА ТА СІМЕЙНА ПСИХОЛОГІЯ -->
         <h2 class="section-title">5. Психологічна допомога дітям та підтримка батьків</h2>
 
@@ -860,7 +781,7 @@
         <div class="card">
             <h3>🤝 Правило «Трьох П» для батьків</h3>
             <p>Ефективний алгоритм, як допомогти дитині пережити стрес і тривогу під час кризових ситуацій:</p>
-            
+
             <div class="accordion-item">
                 <div class="accordion-header" onclick="toggleAccordion(this)">1. Поруч бути <span>＋</span></div>
                 <div class="accordion-content">Опустіться на рівень дитячих очей, прийміть відкриту позу. Візьміть за руки чи ніжно пригорніть до себе. Ваше фізичне тепло — це головний заспокійливий фактор для малюка.</div>
@@ -905,26 +826,33 @@
             </div>
         </div>
 
-
         <!-- 6. ЗБЕРЕЖІТЬ ЦЮ ПАМ'ЯТКУ -->
         <h2 class="section-title">6. Психологічна самодопомога під час війни</h2>
 
         <div class="memo-box">
-            <h3 style="color:var(--accent-terracotta); margin-top:0; font-size:1.1rem; display:flex; align-items:center; gap:8px;">📸 КРИЗОВА ПАМ'ЯТКА (Скріншот)</h3>
+            <h3 style="color:var(--gold-bright); margin-top:0; font-size:1.1rem; display:flex; align-items:center; gap:8px;">📸 КРИЗОВА ПАМ'ЯТКА (Скріншот)</h3>
             <p style="color:var(--text-main); font-size:0.88rem; font-weight:600; margin-bottom:12px;">Екстрений алгоритм дій під час повітряної тривоги та обстрілів:</p>
             <ol>
                 <li><b>Дихання 4-4-4-4:</b> Вдих (4 сек) — Затримка (4 сек) — Видих (4 сек) — Затримка (4 сек).</li>
                 <li><b>Колір-контроль:</b> Знайдіть навколо та назвіть уголос 5 предметів синього або жовтого кольору.</li>
                 <li><b>Фізичний ковток:</b> Зробіть 3 повільних ковтки води, відчуваючи як вона рухається стравоходом.</li>
             </ol>
-            
+
             <div class="memo-footer">
-                <b style="color:var(--accent-sage); font-size:0.85rem;">📞 Номери професійної підтримки:</b>
+                <b style="color:var(--sage); font-size:0.85rem;">📞 Номери професійної підтримки:</b>
                 <div style="margin-top:6px; font-size:0.85rem; color:var(--text-main); line-height:1.6;">
-                    • Катерина (PsyDoc): <b>+380635110069</b><br>
-                    • Анастасія: <b>+380682417264</b>
+                    • Катерина (PsyDoc): <b><a href="tel:+380635110069" style="color:var(--gold-bright); text-decoration:none;">+380 63 511 00 69</a></b><br>
+                    • Анастасія: <b><a href="tel:+380682417264" style="color:var(--gold-bright); text-decoration:none;">+380 68 241 72 64</a></b>
                 </div>
             </div>
+        </div>
+
+        <!-- БЛОК РЕПОСТУ ДЛЯ ОХОПЛЕНЬ -->
+        <div class="share-banner">
+            <div class="share-banner-text">
+                <b>Збережіть або перешліть близьким:</b> швидкий доступ до дихання 4-4-4-4, техніки 5-4-3-2-1 та алгоритму підтримки дітей під час тривоги.
+            </div>
+            <button type="button" class="share-action-btn" id="sharePracticeBtn">🔗 Поділитися вправами</button>
         </div>
 
         <!-- КОРОТКА ДОВІДКА РОСІЙСЬКОЮ -->
@@ -939,6 +867,7 @@
             <a href="index.html">Головна</a>
             <a href="resume.html">Резюме</a>
             <a href="ai-help.html">AI-самодопомога</a>
+            <a href="tests.html">Тести</a>
             <a href="courses.html">Курси</a>
             <a href="shop.html">Магазин</a>
             <a href="contacts.html">Контакти</a>
@@ -949,6 +878,12 @@
         </p>
 
     </div>
+
+    <!-- Плаваюча кнопка швидкого зв'язку -->
+    <a href="https://t.me/x_psydoc_x" target="_blank" rel="noopener noreferrer" class="floating-cta" aria-label="Написати Катерині Тарасовій у Telegram">
+        <span class="dot-live"></span>
+        <span>Написати психологу</span>
+    </a>
 
     <!-- СКРИПТИ -->
     <script>
@@ -966,7 +901,7 @@
                 if (step === 0) {
                     breathCircle.style.transform = "scale(1.28)";
                     breathCircle.style.backgroundColor = "rgba(155, 196, 177, 0.14)";
-                    breathCircle.style.borderColor = "var(--accent-sage)";
+                    breathCircle.style.borderColor = "#9bc4b1";
                     breathCircle.innerText = "Вдих...";
                     breathText.innerText = "Повільно вдихайте повітря носом (4 секунди)";
                     step = 1;
@@ -976,8 +911,8 @@
                     step = 2;
                 } else if (step === 2) {
                     breathCircle.style.transform = "scale(1)";
-                    breathCircle.style.backgroundColor = "rgba(217, 129, 91, 0.12)";
-                    breathCircle.style.borderColor = "var(--accent-terracotta)";
+                    breathCircle.style.backgroundColor = "rgba(212, 175, 55, 0.14)";
+                    breathCircle.style.borderColor = "#d4af37";
                     breathCircle.innerText = "Видих...";
                     breathText.innerText = "Повільно видихайте ротом (4 секунди)";
                     step = 3;
@@ -1001,7 +936,7 @@
             clearInterval(breathInterval);
             breathInterval = null;
             breathCircle.style.transform = "scale(1)";
-            breathCircle.style.borderColor = "var(--sos-pulse)";
+            breathCircle.style.borderColor = "#e15252";
             breathCircle.innerText = "Стоп";
             breathText.innerText = "";
             breathBox.style.display = 'none';
@@ -1157,6 +1092,26 @@
             content.style.display = isOpen ? 'none' : 'block';
             icon.innerText = isOpen ? '＋' : '－';
         }
+
+        // Поділитися кабінетом самодопомоги
+        const sharePracticeBtn = document.getElementById('sharePracticeBtn');
+        sharePracticeBtn.addEventListener('click', async () => {
+            const shareUrl = 'https://x-psydoc-x.github.io/practice.html';
+            const shareData = {
+                title: 'Кабінет психологічної самодопомоги | PsyDoc',
+                text: 'Безкоштовні інтерактивні вправи від тривоги, дихання 4-4-4-4 та алгоритм підтримки дітей:',
+                url: shareUrl
+            };
+            try {
+                if (navigator.share) {
+                    await navigator.share(shareData);
+                } else {
+                    await navigator.clipboard.writeText(shareUrl);
+                    sharePracticeBtn.textContent = '✓ Посилання скопійовано!';
+                    setTimeout(() => { sharePracticeBtn.textContent = '🔗 Поділитися вправами'; }, 2400);
+                }
+            } catch (_) {}
+        });
 
         // Автооновлення року в копірайті
         document.getElementById('year').textContent = new Date().getFullYear();
