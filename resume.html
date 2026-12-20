@@ -42,63 +42,84 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfilePage",
-      "@id": "https://x-psydoc-x.github.io/resume.html#profilepage",
-      "url": "https://x-psydoc-x.github.io/resume.html",
-      "name": "Резюме — Катерина Тарасова (PsyDoc)",
-      "inLanguage": ["uk", "ru"],
-      "mainEntity": {
-        "@type": "Person",
-        "@id": "https://x-psydoc-x.github.io/#kateryna",
-        "name": "Катерина Тарасова",
-        "alternateName": ["PsyDoc", "Екатерина Тарасова"],
-        "jobTitle": "Кризовий психолог, практична психологиня, тренерка, розробниця",
-        "description": "Практикуюча кризова інтегративна психологиня, ветеранка війни (УБД), авторка візуального атласу «КОД ПСИХІКИ», книг, психоедукацій та колод МАК, розробниця програмного забезпечення.",
-        "url": "https://x-psydoc-x.github.io/resume.html",
-        "image": "https://x-psydoc-x.github.io/avatar.jpg",
-        "email": "mailto:x.psydoc.x@gmail.com",
-        "telephone": [
-          "+380635110069",
-          "+380977836554"
-        ],
-        "knowsLanguage": ["uk", "ru"],
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Рівне",
-          "addressRegion": "Рівненська область",
-          "addressCountry": "UA"
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Головна",
+              "item": "https://x-psydoc-x.github.io/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Резюме",
+              "item": "https://x-psydoc-x.github.io/resume.html"
+            }
+          ]
         },
-        "alumniOf": [
-          {
-            "@type": "EducationalOrganization",
-            "name": "РІ ВМУРоЛ «Україна»"
-          },
-          {
-            "@type": "EducationalOrganization",
-            "name": "МЕГУ"
+        {
+          "@type": "ProfilePage",
+          "@id": "https://x-psydoc-x.github.io/resume.html#profilepage",
+          "url": "https://x-psydoc-x.github.io/resume.html",
+          "name": "Резюме — Катерина Тарасова (PsyDoc)",
+          "inLanguage": ["uk", "ru"],
+          "mainEntity": {
+            "@type": "Person",
+            "@id": "https://x-psydoc-x.github.io/#kateryna",
+            "name": "Катерина Тарасова",
+            "alternateName": ["PsyDoc", "Екатерина Тарасова"],
+            "jobTitle": "Кризовий психолог, практична психологиня, тренерка, розробниця",
+            "description": "Практикуюча кризова інтегративна психологиня, ветеранка війни (УБД), авторка візуального атласу «КОД ПСИХІКИ», книг, психоедукацій та колод МАК, розробниця програмного забезпечення.",
+            "url": "https://x-psydoc-x.github.io/resume.html",
+            "image": "https://x-psydoc-x.github.io/avatar.jpg",
+            "email": "mailto:x.psydoc.x@gmail.com",
+            "telephone": [
+              "+380635110069",
+              "+380977836554"
+            ],
+            "knowsLanguage": ["uk", "ru"],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Рівне",
+              "addressRegion": "Рівненська область",
+              "addressCountry": "UA"
+            },
+            "alumniOf": [
+              {
+                "@type": "EducationalOrganization",
+                "name": "РІ ВМУРоЛ «Україна»"
+              },
+              {
+                "@type": "EducationalOrganization",
+                "name": "МЕГУ"
+              }
+            ],
+            "sameAs": [
+              "https://x-psydoc-x.github.io",
+              "https://t.me/x_psydoc_x",
+              "https://www.instagram.com/x.psydoc.x",
+              "https://www.facebook.com/ekaterina.tarasova.14766",
+              "https://drive.google.com/drive/folders/1N3Z0gxNIm2DoTh3ny2qMu5FOGIKSLNNX?usp=drive_link"
+            ],
+            "knowsAbout": [
+              "Кризове консультування",
+              "КПТ",
+              "TRiM",
+              "ПТСР та травмотерапія",
+              "Психосоціальна підтримка",
+              "Метафоричні асоціативні карти",
+              "Python",
+              "FastAPI",
+              "OpenCV",
+              "FFmpeg",
+              "SEO"
+            ]
           }
-        ],
-        "sameAs": [
-          "https://x-psydoc-x.github.io",
-          "https://t.me/x_psydoc_x",
-          "https://www.instagram.com/x.psydoc.x",
-          "https://www.facebook.com/ekaterina.tarasova.14766",
-          "https://drive.google.com/drive/folders/1N3Z0gxNIm2DoTh3ny2qMu5FOGIKSLNNX?usp=drive_link"
-        ],
-        "knowsAbout": [
-          "Кризове консультування",
-          "КПТ",
-          "TRiM",
-          "ПТСР та травмотерапія",
-          "Психосоціальна підтримка",
-          "Метафоричні асоціативні карти",
-          "Python",
-          "FastAPI",
-          "OpenCV",
-          "FFmpeg",
-          "SEO"
-        ]
-      }
+        }
+      ]
     }
     </script>
 
@@ -106,8 +127,8 @@
         :root {
             --navy: #0e1d3b;
             --navy-mid: #1b2f58;
-            --gold: #c9a449;
-            --gold-bright: #e5c46e;
+            --gold: #d4af37;
+            --gold-bright: #e6c667;
             --paper: #f7f8fa;
             --card: #ffffff;
             --ink: #162033;
@@ -129,16 +150,19 @@
 
         /* Навігація сайту */
         .site-nav {
-            background: var(--navy);
+            background: #0b1411;
             padding: 12px 16px;
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
             gap: 10px 18px;
             border-bottom: 2px solid var(--gold);
+            position: sticky;
+            top: 0;
+            z-index: 100;
         }
         .site-nav a {
-            color: #dce4f2;
+            color: #dce7e2;
             text-decoration: none;
             font-size: 12.5px;
             font-weight: 600;
@@ -152,7 +176,7 @@
 
         .page-wrap {
             max-width: 1040px;
-            margin: 18px auto 36px;
+            margin: 18px auto 72px;
             padding: 0 12px;
         }
 
@@ -348,10 +372,13 @@
 
         .print-bar {
             margin: 14px 0 0;
-            text-align: right;
+            display: flex;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+            gap: 10px;
         }
         .print-btn {
-            background: var(--navy);
+            background: #0b1411;
             color: var(--gold-bright);
             border: 1px solid var(--gold);
             padding: 9px 18px;
@@ -361,7 +388,7 @@
             font-weight: 700;
             cursor: pointer;
         }
-        .print-btn:hover { background: var(--navy-mid); }
+        .print-btn:hover { background: #15241e; }
 
         /* Футер сайту */
         .site-footer {
@@ -394,6 +421,39 @@
             color: var(--muted);
         }
 
+        /* Плаваюча кнопка швидкого зв'язку */
+        .floating-cta {
+            position: fixed;
+            right: 18px;
+            bottom: 18px;
+            z-index: 95;
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 11px 18px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, #0b1411 0%, #152620 100%);
+            border: 1.5px solid var(--gold);
+            color: var(--gold-bright);
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+            transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+        }
+        .floating-cta:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-bright) 100%);
+            color: #09100d;
+        }
+        .floating-cta .dot-live {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #4ade80;
+            box-shadow: 0 0 8px #4ade80;
+        }
+
         @media (max-width: 820px) {
             .main-grid {
                 grid-template-columns: 1fr;
@@ -407,7 +467,7 @@
 
         @media print {
             body { background: #ffffff; font-size: 11px; }
-            .site-nav, .banner-actions-bar, .ru-summary, .print-bar, .site-footer { display: none; }
+            .site-nav, .banner-actions-bar, .ru-summary, .print-bar, .site-footer, .floating-cta { display: none; }
             .page-wrap { margin: 0; padding: 0; max-width: 100%; }
             .full-banner-box, .resume-sheet { box-shadow: none; border-radius: 0; }
         }
@@ -420,6 +480,7 @@
         <a href="resume.html" class="active">Резюме</a>
         <a href="practice.html">Самодопомога</a>
         <a href="ai-help.html">AI-самодопомога</a>
+        <a href="tests.html">Тести</a>
         <a href="courses.html">Курси</a>
         <a href="shop.html">Магазин</a>
         <a href="contacts.html">Контакти</a>
@@ -584,7 +645,8 @@
         </details>
 
         <div class="print-bar">
-            <button class="print-btn" onclick="window.print()">Зберегти в PDF / Друк</button>
+            <button class="print-btn" type="button" id="shareResumeBtn">🔗 Поділитися резюме</button>
+            <button class="print-btn" type="button" onclick="window.print()">Зберегти в PDF / Друк</button>
         </div>
 
         <div class="site-footer">
@@ -593,6 +655,7 @@
                 <a href="resume.html">Резюме</a>
                 <a href="practice.html">Самодопомога</a>
                 <a href="ai-help.html">AI-самодопомога</a>
+                <a href="tests.html">Тести</a>
                 <a href="courses.html">Курси</a>
                 <a href="shop.html">Магазин</a>
                 <a href="contacts.html">Контакти</a>
@@ -602,6 +665,33 @@
 
     </div>
 
-    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <!-- Плаваюча кнопка швидкого зв'язку -->
+    <a href="https://t.me/x_psydoc_x" target="_blank" rel="noopener noreferrer" class="floating-cta" aria-label="Написати Катерині Тарасовій у Telegram">
+        <span class="dot-live"></span>
+        <span>Написати психологу</span>
+    </a>
+
+    <script>
+        const shareResumeBtn = document.getElementById('shareResumeBtn');
+        shareResumeBtn.addEventListener('click', async () => {
+            const shareUrl = 'https://x-psydoc-x.github.io/resume.html';
+            const shareData = {
+                title: 'Резюме — Катерина Тарасова (PsyDoc)',
+                text: 'Кризовий психолог, ветеранка війни, авторка курсів, книг та МАК, розробниця:',
+                url: shareUrl
+            };
+            try {
+                if (navigator.share) {
+                    await navigator.share(shareData);
+                } else {
+                    await navigator.clipboard.writeText(shareUrl);
+                    shareResumeBtn.textContent = '✓ Посилання скопійовано!';
+                    setTimeout(() => { shareResumeBtn.textContent = '🔗 Поділитися резюме'; }, 2400);
+                }
+            } catch (_) {}
+        });
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
