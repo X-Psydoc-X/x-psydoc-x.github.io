@@ -307,6 +307,14 @@
             color: var(--accent-sage);
         }
 
+        .copyright {
+            text-align: center;
+            margin-top: 16px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            opacity: 0.8;
+        }
+
         @media (max-width: 560px) {
             .btn-group-row {
                 flex-direction: column;
@@ -322,12 +330,14 @@
 </head>
 <body>
 
-    <nav class="top-nav" aria-label="Основна навігація">
+    <nav class="top-nav" aria-label="Головна навігація">
         <a href="index.html">Головна</a>
-        <a href="practice.html">Практика</a>
-        <a href="contacts.html" class="active">Контакти</a>
         <a href="resume.html">Резюме</a>
-        <a href="shop.html">Вітрина / Магазин</a>
+        <a href="practice.html">Самодопомога</a>
+        <a href="ai-help.html">AI-самодопомога</a>
+        <a href="courses.html">Курси</a>
+        <a href="shop.html">Магазин</a>
+        <a href="contacts.html" class="active">Контакти</a>
     </nav>
 
     <div class="container">
@@ -394,11 +404,15 @@
         <!-- Швидкі переходи до інших розділів сайту -->
         <div class="card" style="text-align: center;">
             <h3>🗂️ Інші розділи сайту</h3>
-            <p>Перегляньте резюме, вітрину матеріалів або інструменти самодопомоги:</p>
+            <p>Перегляньте резюме, курси, вітрину матеріалів або інструменти самодопомоги:</p>
             <div class="btn-group-row">
                 <a href="resume.html" class="btn btn-sage">Резюме Катерини</a>
-                <a href="shop.html" class="btn btn-sage">Вітрина / Магазин</a>
-                <a href="practice.html" class="btn">Практика</a>
+                <a href="courses.html" class="btn btn-sage">Курси</a>
+                <a href="shop.html" class="btn btn-sage">Магазин</a>
+            </div>
+            <div class="btn-group-row">
+                <a href="practice.html" class="btn">Самодопомога</a>
+                <a href="ai-help.html" class="btn">AI-самодопомога</a>
             </div>
         </div>
 
@@ -413,11 +427,18 @@
         <div class="footer-links">
             <a href="index.html">На головну</a>
             <a href="resume.html">Резюме</a>
+            <a href="courses.html">Курси</a>
             <a href="shop.html">Вітрина / Магазин</a>
             <a href="practice.html">Кабінет самодопомоги</a>
+            <a href="ai-help.html">AI-самодопомога</a>
         </div>
+
+        <p class="copyright">
+            © 2013–<span id="year">2026</span> PsyDoc — Катерина Тарасова · м. Рівне та онлайн
+        </p>
 
     </div>
 
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
