@@ -1,0 +1,275 @@
+/* PsyDoc Unified Theme: Deep Emerald + Noble Gold + Soft Sage */
+:root {
+    --bg-deep: #070d0b;
+    --bg-surface: #0f1815;
+    --bg-elevated: #15221d;
+    --gold: #d4af37;
+    --gold-bright: #e6c667;
+    --gold-soft: rgba(212, 175, 55, 0.14);
+    --gold-border: rgba(212, 175, 55, 0.34);
+    --sage: #9bc4b1;
+    --sage-soft: rgba(155, 196, 177, 0.14);
+    --sage-border: rgba(155, 196, 177, 0.32);
+    --text-main: #f3f7f5;
+    --text-muted: #93a69d;
+    --border-soft: rgba(255, 255, 255, 0.08);
+    --danger: #e15252;
+    --danger-bg: rgba(225, 82, 82, 0.13);
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background:
+        radial-gradient(circle at 88% 4%, rgba(212, 175, 55, 0.08), transparent 38%),
+        radial-gradient(circle at 12% 18%, rgba(155, 196, 177, 0.07), transparent 42%),
+        var(--bg-deep);
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Єдина липка навігація сайту */
+.top-nav {
+    background-color: rgba(11, 19, 16, 0.92);
+    border-bottom: 1px solid var(--gold-border);
+    padding: 13px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+}
+
+.top-nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.87rem;
+    font-weight: 500;
+    padding: 4px 6px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.top-nav a:hover {
+    color: var(--gold-bright);
+}
+
+.top-nav a.active {
+    color: var(--gold);
+    font-weight: 600;
+    border-bottom: 2px solid var(--gold);
+}
+
+/* Єдині акцентні кнопки */
+.cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cta-btn {
+    flex: 1 1 180px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 18px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: transform 0.16s ease, filter 0.2s ease, border-color 0.2s ease;
+}
+
+.cta-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06);
+}
+
+.cta-gold {
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-bright) 100%);
+    color: #09100d;
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.22);
+}
+
+.cta-tg {
+    background: linear-gradient(135deg, #229ED9, #1a85b8);
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(34, 158, 217, 0.22);
+}
+
+.cta-sage {
+    background: var(--sage-soft);
+    color: var(--sage);
+    border-color: var(--sage-border);
+}
+
+.cta-ghost {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-main);
+    border-color: var(--border-soft);
+}
+
+/* Блок репосту для охоплень */
+.share-banner {
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.08), rgba(155, 196, 177, 0.06));
+    border: 1px dashed var(--gold-border);
+    border-radius: 18px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.share-banner-text {
+    font-size: 0.86rem;
+    color: #d6e2dc;
+    max-width: 520px;
+}
+
+.share-banner-text b {
+    color: var(--gold-bright);
+}
+
+.share-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-border);
+    color: var(--gold-bright);
+    font-family: inherit;
+    font-size: 0.83rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.share-action-btn:hover {
+    background: var(--gold);
+    color: #09100d;
+}
+
+/* Двомовний SEO-блок (RU) */
+.ru-summary {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-soft);
+    border-left: 3px solid var(--gold);
+    border-radius: 16px;
+    padding: 14px 18px;
+    margin-top: 18px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.ru-summary summary {
+    cursor: pointer;
+    color: var(--gold-bright);
+    font-weight: 600;
+}
+
+/* Єдиний футер */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid var(--gold-border);
+}
+
+.footer-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.86rem;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--gold-bright);
+    text-decoration: underline;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 14px;
+    font-size: 0.83rem;
+    color: var(--text-muted);
+    opacity: 0.85;
+}
+
+/* Плаваюча кнопка швидкого зв'язку */
+.floating-cta {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 95;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 20px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #101e19 0%, #172b24 100%);
+    border: 1.5px solid var(--gold);
+    color: var(--gold-bright);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(212, 175, 55, 0.15);
+    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.floating-cta:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-bright) 100%);
+    color: #09100d;
+}
+
+.floating-cta .dot-live {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #4ade80;
+    box-shadow: 0 0 8px #4ade80;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .floating-cta {
+        right: 14px;
+        bottom: 14px;
+        padding: 11px 15px;
+        font-size: 0.81rem;
+    }
+    .share-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
