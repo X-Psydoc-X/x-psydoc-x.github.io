@@ -1,537 +1,648 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Курси та тренінги | PsyDoc — Катерина Тарасова</title>
-  <meta name="description" content="Доступні авторські курси, психоедукаційні програми та тренінги від Катерини Тарасової (PsyDoc): «Від фронту до дому», «Острів моїх почуттів», корпоративні заходи. Рівне та онлайн.">
-  <style>
-    :root {
-      --bg: #0b0b0f;
-      --surface: #14141c;
-      --surface-hover: #1b1b26;
-      --gold: #d4af37;
-      --gold-soft: rgba(212, 175, 55, 0.14);
-      --border: rgba(212, 175, 55, 0.28);
-      --text: #f2f2f5;
-      --muted: #a6a6b8;
-      --green: #4ade80;
-      --green-soft: rgba(74, 222, 128, 0.12);
-      --green-border: rgba(74, 222, 128, 0.32);
-      --radius: 16px;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    <!-- SEO-ОПТИМІЗАЦІЯ ТА АВТОРСТВО (UK + RU) -->
+    <title>Авторські курси та тренінги — «Від фронту до дому», дитячі програми, корпоративні воркшопи | PsyDoc</title>
+    <meta name="description" content="Доступні авторські курси, психоедукаційні програми та тренінги від Катерини Тарасової (PsyDoc): двонаправлений курс «Від фронту до дому» (для ветеранів і для цивільних/родин), дитяча програма «Острів моїх почуттів» (7–10 років) та корпоративні тренінги. м. Рівне та онлайн. | Авторские курсы, психоэдукации и тренинги от Екатерины Тарасовой (PsyDoc) в Ровно и онлайн.">
+    <meta name="keywords" content="курси психології Рівне, Від фронту до дому курс, комунікація з ветеранами тренінг, адаптація ветеранів психологія, Острів моїх почуттів дитяча програма, корпоративні тренінги вигорання, психоедукація Рівне онлайн, Катерина Тарасова PsyDoc, тренинги психология Ровно онлайн, курс адаптации ветеранов, профилактика выгорания тренинг">
+    <meta name="author" content="Катерина Тарасова (PsyDoc)">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://x-psydoc-x.github.io/courses.html">
+    <link rel="alternate" hreflang="uk" href="https://x-psydoc-x.github.io/courses.html">
+    <link rel="alternate" hreflang="ru" href="https://x-psydoc-x.github.io/courses.html">
+    <link rel="alternate" hreflang="x-default" href="https://x-psydoc-x.github.io/courses.html">
 
-    html {
-      scroll-behavior: smooth;
-    }
+    <!-- Open Graph для соцмереж (UK + RU) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:site_name" content="PsyDoc — Простір Ментальної Стійкості">
+    <meta property="og:title" content="Авторські курси та тренінги | PsyDoc — Катерина Тарасова">
+    <meta property="og:description" content="Психоедукаційний курс «Від фронту до дому» (2 напрямки), дитяча програма «Острів моїх почуттів» та тренінги для організацій. Очно у м. Рівне та онлайн.">
+    <meta property="og:url" content="https://x-psydoc-x.github.io/courses.html">
+    <meta property="og:image" content="https://x-psydoc-x.github.io/avatar.jpg">
+    <meta property="og:image:alt" content="Авторські курси та тренінги PsyDoc — Катерина Тарасова">
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
-      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.08), transparent 45%), var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      min-height: 100vh;
-    }
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Авторські курси та тренінги | PsyDoc">
+    <meta name="twitter:description" content="«Від фронту до дому», «Острів моїх почуттів» та практичні тренінги для організацій. м. Рівне та онлайн.">
+    <meta name="twitter:image" content="https://x-psydoc-x.github.io/avatar.jpg">
 
-    a {
-      color: var(--gold);
-      text-decoration: none;
-    }
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23d4af37' stroke-width='2'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23070d0b'/%3E%3Cpath d='M16 6C16 6 23 13 23 18C23 21.8 19.8 25 16 25C12.2 25 9 21.8 9 18C9 13 16 6 16 6Z' fill='%239bc4b1' fill-opacity='0.28' stroke='%239bc4b1'/%3E%3Cpath d='M16 13C16 13 20 17 20 20C20 22.2 18.2 24 16 24C13.8 24 12 22.2 12 20C12 17 16 13 16 13Z' fill='%23d4af37' stroke='%23d4af37'/%3E%3C/svg%3E">
 
-    a:hover {
-      text-decoration: underline;
-    }
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="theme.css">
 
-    .container {
-      width: 100%;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 0 20px;
+    <!-- МІКРОРОЗМІТКА SCHEMA.ORG (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Головна",
+              "item": "https://x-psydoc-x.github.io/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Курси та тренінги",
+              "item": "https://x-psydoc-x.github.io/courses.html"
+            }
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://x-psydoc-x.github.io/courses.html#courses",
+          "name": "Авторські курси та тренінги PsyDoc",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Course",
+                "name": "Від фронту до дому: як будувати діалог без мінних полів",
+                "description": "Двонаправлений психоедукаційний курс (5 сесій): окремі програми для ветеранів війни та для цивільних і родин.",
+                "provider": {
+                  "@type": "Person",
+                  "name": "Катерина Тарасова (PsyDoc)",
+                  "url": "https://x-psydoc-x.github.io/resume.html"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Course",
+                "name": "Острів моїх почуттів",
+                "description": "Структурована психоедукаційна програма для дітей 7–10 років (8 занять): емоційний інтелект, самооцінка та кордони.",
+                "provider": {
+                  "@type": "Person",
+                  "name": "Катерина Тарасова (PsyDoc)",
+                  "url": "https://x-psydoc-x.github.io/resume.html"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Course",
+                "name": "Тренінги та психоедукації для організацій",
+                "description": "Практичні воркшопи з етики комунікації з ветеранами, профілактики вигорання та ментальної стійкості для команд і громад.",
+                "provider": {
+                  "@type": "Person",
+                  "name": "Катерина Тарасова (PsyDoc)",
+                  "url": "https://x-psydoc-x.github.io/resume.html"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://x-psydoc-x.github.io/#practice",
+          "name": "PsyDoc — Простір Ментальної Стійкості",
+          "foundingDate": "2013",
+          "url": "https://x-psydoc-x.github.io/",
+          "telephone": ["+380635110069", "+380977836554"],
+          "email": "mailto:x.psydoc.x@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Рівне",
+            "addressRegion": "Рівненська область",
+            "addressCountry": "UA"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "У якому форматі проходять курси та тренінги PsyDoc?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Програми проводяться очно у м. Рівне, у форматі виїзних тренінгів для організацій та громад, а також онлайн для учасників із будь-якого міста."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Кому підходить курс «Від фронту до дому»?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Курс має два окремі напрямки: перший створений для ветеранів війни (адаптація, опори, робота з тригерами), другий — для цивільних, родин військових і колективів, які хочуть навчитися поважної комунікації без тиску."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Чи можна адаптувати тренінг під конкретний колектив або організацію?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Так. Програма, тривалість і практичні вправи адаптуються під запит вашої команди, освітнього закладу чи ветеранського простору."
+              }
+            }
+          ]
+        }
+      ]
     }
+    </script>
 
-    /* Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(11, 11, 15, 0.9);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
+    <style>
+        .container {
+            width: 100%;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 28px 16px 96px;
+        }
 
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 14px;
-      padding: 16px 0;
-    }
+        /* Hero */
+        .hero {
+            text-align: center;
+            margin-bottom: 28px;
+        }
 
-    .brand {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      color: var(--gold);
-      text-decoration: none;
-    }
+        .hero-badge {
+            display: inline-block;
+            padding: 5px 14px;
+            border-radius: 999px;
+            background: var(--gold-soft);
+            border: 1px solid var(--gold-border);
+            color: var(--gold-bright);
+            font-size: 0.77rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
 
-    .brand span {
-      color: var(--text);
-      font-weight: 400;
-      font-size: 0.92rem;
-      margin-left: 8px;
-      letter-spacing: 0.01em;
-    }
+        .hero h1 {
+            font-size: clamp(1.65rem, 4vw, 2.35rem);
+            font-weight: 700;
+            margin: 0 0 12px;
+            background: linear-gradient(135deg, var(--text-main) 25%, var(--gold-bright) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
 
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      font-size: 0.95rem;
-    }
+        .hero p {
+            max-width: 680px;
+            margin: 0 auto 20px;
+            color: var(--text-muted);
+            font-size: 0.94rem;
+        }
 
-    .nav-links a {
-      color: var(--muted);
-      transition: color 0.2s;
-    }
+        .quick-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
 
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--gold);
-      text-decoration: none;
-    }
+        .chip {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 999px;
+            background: var(--gold-soft);
+            border: 1px solid var(--gold-border);
+            color: var(--text-main);
+            font-size: 0.85rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.2s, border-color 0.2s, color 0.2s;
+        }
 
-    /* Hero */
-    .hero {
-      padding: 56px 0 36px;
-      text-align: center;
-    }
+        .chip:hover {
+            background: rgba(212, 175, 55, 0.24);
+            border-color: var(--gold);
+            color: var(--gold-bright);
+        }
 
-    .hero h1 {
-      font-size: clamp(1.9rem, 4vw, 2.7rem);
-      color: var(--gold);
-      margin-bottom: 14px;
-      letter-spacing: 0.01em;
-    }
+        /* Course Cards */
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
 
-    .hero p {
-      max-width: 700px;
-      margin: 0 auto 24px;
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
+        .course-card {
+            background: linear-gradient(135deg, rgba(15, 24, 21, 0.98) 0%, rgba(21, 34, 29, 0.94) 100%);
+            border: 1px solid var(--gold-border);
+            border-radius: 22px;
+            padding: 28px 26px;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4);
+            scroll-margin-top: 84px;
+        }
 
-    .quick-nav {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-    }
+        .card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
 
-    .chip {
-      display: inline-block;
-      padding: 8px 16px;
-      border-radius: 999px;
-      background: var(--gold-soft);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-size: 0.9rem;
-      transition: background 0.2s, border-color 0.2s;
-    }
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
 
-    .chip:hover {
-      background: rgba(212, 175, 55, 0.24);
-      border-color: var(--gold);
-      text-decoration: none;
-    }
+        .badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: var(--gold-soft);
+            border: 1px solid var(--gold-border);
+            color: var(--gold-bright);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
 
-    /* Course Cards */
-    main {
-      padding-bottom: 64px;
-      display: flex;
-      flex-direction: column;
-      gap: 28px;
-    }
+        .badge-status {
+            background: rgba(74, 222, 128, 0.12);
+            border-color: rgba(74, 222, 128, 0.35);
+            color: #4ade80;
+        }
 
-    .course-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 32px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
-      scroll-margin-top: 90px;
-    }
+        .course-price {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--gold-bright);
+        }
 
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
+        .course-card h2 {
+            font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+            margin: 0 0 10px;
+            color: var(--text-main);
+        }
 
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+        .course-subtitle {
+            color: #c5d4cd;
+            margin: 0 0 20px;
+            font-size: 0.93rem;
+        }
 
-    .badge {
-      display: inline-block;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: var(--gold-soft);
-      border: 1px solid var(--border);
-      color: var(--gold);
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-    }
+        .tracks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px;
+            margin-bottom: 20px;
+        }
 
-    .badge-status {
-      background: var(--green-soft);
-      border-color: var(--green-border);
-      color: var(--green);
-    }
+        .track-box {
+            padding: 16px 18px;
+            background: rgba(0, 0, 0, 0.24);
+            border: 1px solid var(--border-soft);
+            border-top: 3px solid var(--gold);
+            border-radius: 14px;
+        }
 
-    .course-price {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--gold);
-    }
+        .track-box h3 {
+            font-size: 0.96rem;
+            color: var(--gold-bright);
+            margin: 0 0 6px;
+        }
 
-    .course-card h2 {
-      font-size: clamp(1.38rem, 2.5vw, 1.82rem);
-      margin-bottom: 10px;
-      color: var(--text);
-    }
+        .track-box p {
+            color: #d9e5df;
+            font-size: 0.88rem;
+            margin: 0;
+        }
 
-    .course-subtitle {
-      color: var(--muted);
-      margin-bottom: 20px;
-      font-size: 1rem;
-    }
+        .module-list {
+            list-style: none;
+            display: grid;
+            gap: 10px;
+            margin: 0 0 20px;
+            padding: 0;
+        }
 
-    .tracks-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-      margin-bottom: 22px;
-    }
+        .module-list li {
+            padding: 12px 15px;
+            background: rgba(0, 0, 0, 0.24);
+            border-left: 3px solid var(--sage);
+            border-radius: 10px;
+            color: #dce7e2;
+            font-size: 0.9rem;
+        }
 
-    .track-box {
-      padding: 16px 18px;
-      background: rgba(255, 255, 255, 0.025);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-top: 3px solid var(--gold);
-      border-radius: 10px;
-    }
+        .module-list strong {
+            color: var(--gold-bright);
+        }
 
-    .track-box h3 {
-      font-size: 1rem;
-      color: var(--gold);
-      margin-bottom: 6px;
-    }
+        .course-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 22px;
+            padding-top: 14px;
+            margin-bottom: 18px;
+            border-top: 1px solid var(--border-soft);
+            color: var(--sage);
+            font-size: 0.84rem;
+            font-weight: 500;
+        }
 
-    .track-box p {
-      color: #e4e4ec;
-      font-size: 0.94rem;
-    }
+        /* FAQ */
+        .faq-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 20px;
+            padding: 22px 24px;
+            margin-top: 22px;
+        }
 
-    .module-list {
-      list-style: none;
-      display: grid;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
+        .faq-card h2 {
+            margin: 0 0 10px;
+            font-size: 1.15rem;
+            color: var(--gold-bright);
+        }
 
-    .module-list li {
-      padding: 12px 16px;
-      background: rgba(255, 255, 255, 0.025);
-      border-left: 3px solid var(--gold);
-      border-radius: 8px;
-      color: #e4e4ec;
-      font-size: 0.96rem;
-    }
+        .faq-item {
+            border-bottom: 1px solid var(--border-soft);
+            padding: 10px 0;
+            font-size: 0.86rem;
+            color: var(--text-muted);
+        }
 
-    .module-list strong {
-      color: var(--gold);
-    }
+        .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
+        .faq-item summary { cursor: pointer; color: var(--text-main); font-weight: 600; }
+        .faq-item p { margin: 8px 0 0; }
 
-    .course-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px 24px;
-      padding-top: 16px;
-      margin-bottom: 22px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .course-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .btn-primary,
-    .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 22px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: transform 0.15s, background 0.2s, border-color 0.2s;
-      text-decoration: none;
-    }
-
-    .btn-primary {
-      background: var(--gold);
-      color: #0b0b0f;
-    }
-
-    .btn-primary:hover {
-      background: #e3c24f;
-      text-decoration: none;
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    .btn-secondary:hover {
-      background: var(--surface-hover);
-      border-color: var(--gold);
-      text-decoration: none;
-    }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0 36px;
-      color: var(--muted);
-      font-size: 0.9rem;
-      text-align: center;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px 20px;
-      margin-bottom: 10px;
-    }
-
-    @media (max-width: 640px) {
-      .course-card {
-        padding: 22px 18px;
-      }
-
-      .brand span {
-        display: none;
-      }
-    }
-  </style>
+        @media (max-width: 640px) {
+            .course-card {
+                padding: 20px 16px;
+            }
+        }
+    </style>
 </head>
 <body>
 
-  <header>
-    <div class="container nav">
-      <a href="index.html" class="brand">PsyDoc <span>Катерина Тарасова</span></a>
-      <nav class="nav-links" aria-label="Головна навігація">
+    <nav class="top-nav" aria-label="Головна навігація">
         <a href="index.html">Головна</a>
         <a href="resume.html">Резюме</a>
         <a href="practice.html">Самодопомога</a>
+        <a href="ai-help.html">AI-самодопомога</a>
+        <a href="tests.html">Тести</a>
         <a href="courses.html" class="active">Курси</a>
         <a href="shop.html">Магазин</a>
-      </nav>
+        <a href="contacts.html">Контакти</a>
+    </nav>
+
+    <div class="container">
+        <header class="hero">
+            <span class="hero-badge">Авторські програми · м. Рівне та онлайн</span>
+            <h1>Авторські курси та тренінги</h1>
+            <p>
+                Актуальні психоедукаційні програми, курси та практичні воркшопи для дорослих, ветеранів, родин, дітей та організацій від Катерини Тарасової (PsyDoc).
+            </p>
+            <div class="quick-nav">
+                <a href="#front-to-home" class="chip">«Від фронту до дому»</a>
+                <a href="#island-of-feelings" class="chip">«Острів моїх почуттів» (7–10 років)</a>
+                <a href="#trainings" class="chip">Тренінги для організацій</a>
+            </div>
+        </header>
+
+        <main>
+            <!-- Курс 1 -->
+            <section id="front-to-home" class="course-card">
+                <div class="card-top">
+                    <div class="badges">
+                        <span class="badge badge-status">В наявності</span>
+                        <span class="badge">Психоедукаційний курс</span>
+                    </div>
+                    <div class="course-price">За запитом</div>
+                </div>
+                <h2>«Від фронту до дому: як будувати діалог без мінних полів»</h2>
+                <p class="course-subtitle">
+                    Авторська програма з двома окремими напрямками. Створена для того, щоб допомогти ветеранам війни, їхнім родинам і цивільним краще розуміти одне одного та будувати безпечну, поважну комунікацію.
+                </p>
+
+                <div class="tracks-grid">
+                    <div class="track-box">
+                        <h3>Напрямок 1: для ветеранів війни</h3>
+                        <p>
+                            Адаптація до цивільного життя, розпізнавання власних тригерів, відновлення внутрішніх опор та екологічна взаємодія з близькими й соціумом.
+                        </p>
+                    </div>
+                    <div class="track-box">
+                        <h3>Напрямок 2: для цивільних і родин</h3>
+                        <p>
+                            Як говорити без тиску й «мінних полів», підтримувати поруч, зберігати власні межі та розуміти особливості досвіду після повернення.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="course-meta">
+                    <span>📍 Формат: очно у м. Рівне / онлайн</span>
+                    <span>📅 Обсяг: цикл із 5 сесій</span>
+                    <span>👥 Аудиторія: групи, родини, організації</span>
+                </div>
+
+                <div class="cta-row">
+                    <a href="https://t.me/x_psydoc_x?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%BE!%20%D0%A6%D1%96%D0%BA%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BA%D1%83%D1%80%D1%81%20%C2%AB%D0%92%D1%96%D0%B4%20%D1%84%D1%80%D0%BE%D0%BD%D1%82%D1%83%20%D0%B4%D0%BE%20%D0%B4%D0%BE%D0%BC%D1%83%C2%BB." class="cta-btn cta-gold" target="_blank" rel="noopener noreferrer">
+                        💬 Записатися в Telegram (@x_psydoc_x)
+                    </a>
+                    <a href="https://forms.gle/7rKhADH2onNPycK9A" class="cta-btn cta-sage" target="_blank" rel="noopener noreferrer">
+                        ✍️ Реєстрація на курс (анкета)
+                    </a>
+                    <a href="tests.html#pcl5" class="cta-btn cta-ghost">
+                        📋 Скринінг ПТСР (PCL-5)
+                    </a>
+                </div>
+            </section>
+
+            <!-- Курс 2 -->
+            <section id="island-of-feelings" class="course-card">
+                <div class="card-top">
+                    <div class="badges">
+                        <span class="badge badge-status">В наявності</span>
+                        <span class="badge">Дитяча програма</span>
+                    </div>
+                    <div class="course-price">За запитом</div>
+                </div>
+                <h2>«Острів моїх почуттів»</h2>
+                <p class="course-subtitle">
+                    Структурована психоедукаційна програма для дітей 7–10 років. Через гру, творчі завдання та безпечний діалог діти вчаться краще розуміти свої емоції, сильні сторони та особисті кордони.
+                </p>
+
+                <ul class="module-list">
+                    <li><strong>Емоційний інтелект</strong> — знайомство з власними почуттями та безпечні способи їх проживання.</li>
+                    <li><strong>Самооцінка та опори</strong> — дослідження своїх талантів, ресурсів і того, що допомагає справлятися з труднощами.</li>
+                    <li><strong>Кордони та спілкування</strong> — навички поваги до себе й інших, упевнена поведінка в колективі.</li>
+                </ul>
+
+                <div class="course-meta">
+                    <span>🧒 Вік учасників: 7–10 років</span>
+                    <span>📅 Обсяг: 8 занять</span>
+                    <span>📍 Формат: групові зустрічі / під запит</span>
+                </div>
+
+                <div class="cta-row">
+                    <a href="https://t.me/x_psydoc_x?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%BE!%20%D0%A6%D1%96%D0%BA%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B4%D0%B8%D1%82%D1%8F%D1%87%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20%C2%AB%D0%9E%D1%81%D1%82%D1%80%D1%96%D0%B2%20%D0%BC%D0%BE%D1%97%D1%85%20%D0%BF%D0%BE%D1%87%D1%83%D1%82%D1%82%D1%96%D0%B2%C2%BB." class="cta-btn cta-gold" target="_blank" rel="noopener noreferrer">
+                        💬 Дізнатися деталі в Telegram
+                    </a>
+                    <a href="https://wa.me/380635110069" class="cta-btn cta-sage" target="_blank" rel="noopener noreferrer">
+                        📱 Написати у WhatsApp
+                    </a>
+                </div>
+            </section>
+
+            <!-- Блок 3: Тренінги під запит -->
+            <section id="trainings" class="course-card">
+                <div class="card-top">
+                    <div class="badges">
+                        <span class="badge badge-status">Приймаю запити</span>
+                        <span class="badge">Тренінги та воркшопи</span>
+                    </div>
+                    <div class="course-price">За домовленістю</div>
+                </div>
+                <h2>Тренінги та психоедукації для організацій</h2>
+                <p class="course-subtitle">
+                    Проведення одноразових воркшопів та модульних тренінгів для колективів, освітніх закладів, молодіжних і ветеранських просторів. Тематика адаптується під запит вашої аудиторії.
+                </p>
+
+                <ul class="module-list">
+                    <li><strong>Комунікація з ветеранами</strong> — практичні правила коректної, підтримувальної взаємодії без стереотипів.</li>
+                    <li><strong>Стійкість та профілактика вигорання</strong> — робота зі стресом, емоційним виснаженням і відновленням ресурсу.</li>
+                    <li><strong>Особисті межі та самопідтримка</strong> — інтерактивні формати для молоді та дорослих.</li>
+                </ul>
+
+                <div class="course-meta">
+                    <span>📍 Формат: очно у м. Рівне, виїзні заходи, онлайн</span>
+                    <span>🎓 Авторка і тренерка: Катерина Тарасова (PsyDoc)</span>
+                </div>
+
+                <div class="cta-row">
+                    <a href="https://t.me/x_psydoc_x?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%BE!%20%D0%A5%D0%BE%D1%87%D0%B5%D0%BC%D0%BE%20%D0%BE%D0%B1%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B8%20%D1%82%D1%80%D0%B5%D0%BD%D1%96%D0%BD%D0%B3%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D1%88%D0%BE%D1%97%20%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%97." class="cta-btn cta-gold" target="_blank" rel="noopener noreferrer">
+                        💬 Обговорити програму в Telegram
+                    </a>
+                    <a href="mailto:x.psydoc.x@gmail.com" class="cta-btn cta-sage">
+                        ✉️ Написати на пошту
+                    </a>
+                    <a href="tests.html#cbi" class="cta-btn cta-ghost">
+                        📋 Тест вигорання (CBI)
+                    </a>
+                </div>
+            </section>
+
+            <!--
+            ШАБЛОН ДЛЯ НОВОГО КУРСУ (просто розкоментуй і заміни текст):
+
+            <section id="new-course" class="course-card">
+                <div class="card-top">
+                    <div class="badges">
+                        <span class="badge badge-status">В наявності</span>
+                        <span class="badge">Формат / категорія</span>
+                    </div>
+                    <div class="course-price">Ціна або «За запитом»</div>
+                </div>
+                <h2>Назва нового курсу</h2>
+                <p class="course-subtitle">Короткий опис курсу, для кого він і який результат дає.</p>
+                <ul class="module-list">
+                    <li><strong>Модуль 1</strong> — опис теми.</li>
+                    <li><strong>Модуль 2</strong> — опис теми.</li>
+                </ul>
+                <div class="course-meta">
+                    <span>📍 Формат: онлайн / очно</span>
+                    <span>📅 Тривалість: ...</span>
+                </div>
+                <div class="cta-row">
+                    <a href="https://t.me/x_psydoc_x" class="cta-btn cta-gold" target="_blank" rel="noopener noreferrer">
+                        Записатися в Telegram
+                    </a>
+                </div>
+            </section>
+            -->
+        </main>
+
+        <!-- БЛОК РЕПОСТУ ДЛЯ ОХОПЛЕНЬ -->
+        <div class="share-banner">
+            <div class="share-banner-text">
+                <b>Корисно для вашої команди, школи або ветеранської спільноти?</b> Поділіться сторінкою програм PsyDoc у робочому чи батьківському чаті.
+            </div>
+            <button type="button" class="share-action-btn" id="shareCoursesBtn">🔗 Поділитися програмами</button>
+        </div>
+
+        <!-- ЧАСТІ ЗАПИТАННЯ (SEO + FAQPage) -->
+        <section class="faq-card" aria-label="Часті запитання про курси та тренінги">
+            <h2>Часті запитання</h2>
+            <details class="faq-item">
+                <summary>У якому форматі проходять курси та тренінги PsyDoc?</summary>
+                <p>Програми проводяться очно у м. Рівне, у форматі виїзних тренінгів для організацій і громад, а також онлайн для учасників із будь-якого міста.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Кому підходить курс «Від фронту до дому»?</summary>
+                <p>Курс має два окремі напрямки: для ветеранів війни (адаптація, опори, робота з тригерами) та для цивільних, родин і колективів, які хочуть навчитися поважної комунікації без тиску.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Чи можна адаптувати тренінг під конкретний колектив?</summary>
+                <p>Так, тематика, тривалість і практичні вправи підлаштовуються під запит вашої організації, освітнього закладу чи простору.</p>
+            </details>
+        </section>
+
+        <!-- КОРОТКА ДОВІДКА РОСІЙСЬКОЮ -->
+        <details class="ru-summary" lang="ru">
+            <summary>Информация на русском языке (курсы и тренинги PsyDoc)</summary>
+            <p style="margin: 10px 0 0;">
+                <b>Екатерина Тарасова (PsyDoc)</b> проводит авторские психоэдукационные курсы и тренинги очно в Ровно и онлайн: двухнаправленный курс <b>«Від фронту до дому»</b> (отдельно для ветеранов войны и для гражданских/семей), детскую программу <b>«Острів моїх почуттів»</b> (7–10 лет) и корпоративные воркшопы по профилактике выгорания и коммуникации с ветеранами. Запись и сотрудничество: Telegram <b>@x_psydoc_x</b>, тел. <b>+380 63 511 00 69</b>.
+            </p>
+        </details>
+
+        <div class="footer-links">
+            <a href="index.html">Головна</a>
+            <a href="resume.html">Резюме</a>
+            <a href="practice.html">Самодопомога</a>
+            <a href="ai-help.html">AI-самодопомога</a>
+            <a href="tests.html">Тести</a>
+            <a href="shop.html">Магазин</a>
+            <a href="contacts.html">Контакти</a>
+        </div>
+
+        <p class="copyright">
+            © 2013–<span id="year">2026</span> PsyDoc — Катерина Тарасова · м. Рівне та онлайн
+        </p>
     </div>
-  </header>
 
-  <div class="container">
-    <section class="hero">
-      <h1>Авторські курси та тренінги</h1>
-      <p>
-        Актуальні психоедукаційні програми, курси та практичні воркшопи для дорослих, ветеранів, родин, дітей та організацій. Проводяться очно у м. Рівне та онлайн.
-      </p>
-      <div class="quick-nav">
-        <a href="#front-to-home" class="chip">«Від фронту до дому»</a>
-        <a href="#island-of-feelings" class="chip">«Острів моїх почуттів» (7–10 років)</a>
-        <a href="#trainings" class="chip">Тренінги для організацій</a>
-      </div>
-    </section>
+    <!-- Плаваюча кнопка швидкого зв'язку -->
+    <a href="https://t.me/x_psydoc_x" target="_blank" rel="noopener noreferrer" class="floating-cta" aria-label="Написати Катерині Тарасовій у Telegram">
+        <span class="dot-live"></span>
+        <span>Написати психологу</span>
+    </a>
 
-    <main>
-      <!-- Курс 1 -->
-      <section id="front-to-home" class="course-card">
-        <div class="card-top">
-          <div class="badges">
-            <span class="badge badge-status">В наявності</span>
-            <span class="badge">Психоедукаційний курс</span>
-          </div>
-          <div class="course-price">За запитом</div>
-        </div>
-        <h2>«Від фронту до дому: як будувати діалог без мінних полів»</h2>
-        <p class="course-subtitle">
-          Авторська програма з двома окремими напрямками. Створена для того, щоб допомогти ветеранам війни, їхнім родинам і цивільним краще розуміти одне одного та будувати безпечну, поважну комунікацію.
-        </p>
+    <script>
+        const shareCoursesBtn = document.getElementById('shareCoursesBtn');
+        shareCoursesBtn.addEventListener('click', async () => {
+            const shareUrl = 'https://x-psydoc-x.github.io/courses.html';
+            const shareData = {
+                title: 'Авторські курси та тренінги | PsyDoc — Катерина Тарасова',
+                text: 'Курс «Від фронту до дому», дитяча програма «Острів моїх почуттів» та тренінги для організацій:',
+                url: shareUrl
+            };
+            try {
+                if (navigator.share) {
+                    await navigator.share(shareData);
+                } else {
+                    await navigator.clipboard.writeText(shareUrl);
+                    shareCoursesBtn.textContent = '✓ Посилання скопійовано!';
+                    setTimeout(() => { shareCoursesBtn.textContent = '🔗 Поділитися програмами'; }, 2400);
+                }
+            } catch (_) {}
+        });
 
-        <div class="tracks-grid">
-          <div class="track-box">
-            <h3>Напрямок 1: для ветеранів війни</h3>
-            <p>
-              Адаптація до цивільного життя, розпізнавання власних тригерів, відновлення внутрішніх опор та екологічна взаємодія з близькими й соціумом.
-            </p>
-          </div>
-          <div class="track-box">
-            <h3>Напрямок 2: для цивільних і родин</h3>
-            <p>
-              Як говорити без тиску й «мінних полів», підтримувати поруч, зберігати власні межі та розуміти особливості досвіду після повернення.
-            </p>
-          </div>
-        </div>
-
-        <div class="course-meta">
-          <span>Формат: очно у м. Рівне / онлайн</span>
-          <span>Обсяг: цикл із 5 сесій</span>
-          <span>Аудиторія: групи, родини, організації</span>
-        </div>
-
-        <div class="course-actions">
-          <a href="https://t.me/x_psydoc_x" class="btn-primary" target="_blank" rel="noopener">
-            Записатися в Telegram (@x_psydoc_x)
-          </a>
-          <a href="https://forms.gle/YX5XwrXe35r4jne19" class="btn-secondary" target="_blank" rel="noopener">
-            Заповнити форму запису
-          </a>
-        </div>
-      </section>
-
-      <!-- Курс 2 -->
-      <section id="island-of-feelings" class="course-card">
-        <div class="card-top">
-          <div class="badges">
-            <span class="badge badge-status">В наявності</span>
-            <span class="badge">Дитяча програма</span>
-          </div>
-          <div class="course-price">За запитом</div>
-        </div>
-        <h2>«Острів моїх почуттів»</h2>
-        <p class="course-subtitle">
-          Структурована психоедукаційна програма для дітей 7–10 років. Через гру, творчі завдання та безпечний діалог діти вчаться краще розуміти свої емоції, сильні сторони та особисті кордони.
-        </p>
-
-        <ul class="module-list">
-          <li><strong>Емоційний інтелект</strong> — знайомство з власними почуттями та безпечні способи їх проживання.</li>
-          <li><strong>Самооцінка та опори</strong> — дослідження своїх талантів, ресурсів і того, що допомагає справлятися з труднощами.</li>
-          <li><strong>Кордони та спілкування</strong> — навички поваги до себе й інших, упевнена поведінка в колективі.</li>
-        </ul>
-
-        <div class="course-meta">
-          <span>Вік учасників: 7–10 років</span>
-          <span>Обсяг: 8 занять</span>
-          <span>Формат: групові зустрічі / під запит</span>
-        </div>
-
-        <div class="course-actions">
-          <a href="https://t.me/x_psydoc_x" class="btn-primary" target="_blank" rel="noopener">
-            Дізнатися деталі в Telegram
-          </a>
-          <a href="https://wa.me/380635110069" class="btn-secondary" target="_blank" rel="noopener">
-            Написати у WhatsApp
-          </a>
-        </div>
-      </section>
-
-      <!-- Блок 3: Тренінги під запит -->
-      <section id="trainings" class="course-card">
-        <div class="card-top">
-          <div class="badges">
-            <span class="badge badge-status">Приймаю запити</span>
-            <span class="badge">Тренінги та воркшопи</span>
-          </div>
-          <div class="course-price">За домовленістю</div>
-        </div>
-        <h2>Тренінги та психоедукації для організацій</h2>
-        <p class="course-subtitle">
-          Проведення одноразових воркшопів та модульних тренінгів для колективів, освітніх закладів, молодіжних і ветеранських просторів. Тематика адаптується під запит вашої аудиторії.
-        </p>
-
-        <ul class="module-list">
-          <li><strong>Комунікація з ветеранами</strong> — практичні правила коректної, підтримувальної взаємодії без стереотипів.</li>
-          <li><strong>Стійкість та профілактика вигорання</strong> — робота зі стресом, емоційним виснаженням і відновленням ресурсу.</li>
-          <li><strong>Особисті межі та самопідтримка</strong> — інтерактивні формати для молоді та дорослих.</li>
-        </ul>
-
-        <div class="course-meta">
-          <span>Формат: очно у м. Рівне, виїзні заходи, онлайн</span>
-          <span>Авторка і тренерка: Катерина Тарасова (PsyDoc)</span>
-        </div>
-
-        <div class="course-actions">
-          <a href="https://t.me/x_psydoc_x" class="btn-primary" target="_blank" rel="noopener">
-            Обговорити програму в Telegram
-          </a>
-          <a href="mailto:x.psydoc.x@gmail.com" class="btn-secondary">
-            Написати на пошту
-          </a>
-        </div>
-      </section>
-
-      <!--
-      ШАБЛОН ДЛЯ НОВОГО КУРСУ (просто розкоментуй і заміни текст):
-
-      <section id="new-course" class="course-card">
-        <div class="card-top">
-          <div class="badges">
-            <span class="badge badge-status">В наявності</span>
-            <span class="badge">Формат / категорія</span>
-          </div>
-          <div class="course-price">Ціна або «За запитом»</div>
-        </div>
-        <h2>Назва нового курсу</h2>
-        <p class="course-subtitle">Короткий опис курсу, для кого він і який результат дає.</p>
-        <ul class="module-list">
-          <li><strong>Модуль 1</strong> — опис теми.</li>
-          <li><strong>Модуль 2</strong> — опис теми.</li>
-        </ul>
-        <div class="course-meta">
-          <span>Формат: онлайн / очно</span>
-          <span>Тривалість: ...</span>
-        </div>
-        <div class="course-actions">
-          <a href="https://t.me/x_psydoc_x" class="btn-primary" target="_blank" rel="noopener">
-            Записатися в Telegram
-          </a>
-        </div>
-      </section>
-      -->
-    </main>
-
-    <footer>
-      <div class="footer-links">
-        <a href="https://t.me/x_psydoc_x" target="_blank" rel="noopener">Telegram: @x_psydoc_x</a>
-        <a href="https://wa.me/380635110069" target="_blank" rel="noopener">WhatsApp: +380 63 511 00 69</a>
-        <a href="mailto:x.psydoc.x@gmail.com">x.psydoc.x@gmail.com</a>
-      </div>
-      <p>© 2026 PsyDoc — Катерина Тарасова · м. Рівне та онлайн</p>
-    </footer>
-  </div>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
 
 </body>
 </html>
