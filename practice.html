@@ -48,6 +48,9 @@
           "url": "https://x-psydoc-x.github.io/practice.html",
           "name": "Кабінет психологічної самодопомоги онлайн — вправи від тривоги та стресу | PsyDoc",
           "inLanguage": ["uk", "ru"],
+          "isPartOf": {
+            "@id": "https://x-psydoc-x.github.io/#website"
+          },
           "description": "Практичні психологічні вправи та інтерактивні техніки самодопомоги онлайн: дихання за квадратом, заземлення 5-4-3-2-1, когнітивна стабілізація та підтримка дітей.",
           "author": {
             "@type": "Person",
@@ -121,12 +124,12 @@
         /* Навігація сайту */
         nav {
             text-align: center;
-            padding: 16px 16px;
+            padding: 14px 16px;
             background: rgba(0, 0, 0, 0.35);
             border-bottom: 1px solid var(--border-soft);
             display: flex;
             justify-content: center;
-            gap: 20px;
+            gap: 10px 18px;
             flex-wrap: wrap;
         }
 
@@ -134,7 +137,7 @@
             color: var(--text-main);
             text-decoration: none;
             font-weight: 500;
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             padding-bottom: 3px;
             transition: color 0.3s;
         }
@@ -152,7 +155,7 @@
         .container {
             max-width: 680px;
             margin: 0 auto;
-            padding: 24px 16px 80px;
+            padding: 24px 16px 64px;
         }
 
         .main-header {
@@ -594,6 +597,35 @@
             font-weight: 500;
         }
 
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px 18px;
+            margin-top: 32px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border-soft);
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: underline;
+            font-size: 0.86rem;
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-sage);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 14px;
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            opacity: 0.8;
+        }
+
         @media (max-width: 600px) {
             .main-header h1 {
                 font-size: 1.55rem;
@@ -620,10 +652,12 @@
     <!-- Навігація -->
     <nav aria-label="Основна навігація">
         <a href="index.html">Головна</a>
-        <a href="practice.html" class="active">Практика</a>
-        <a href="contacts.html">Контакти</a>
         <a href="resume.html">Резюме</a>
-        <a href="shop.html">Вітрина / Магазин</a>
+        <a href="practice.html" class="active">Самодопомога</a>
+        <a href="ai-help.html">AI-самодопомога</a>
+        <a href="courses.html">Курси</a>
+        <a href="shop.html">Магазин</a>
+        <a href="contacts.html">Контакти</a>
     </nav>
 
     <div class="container">
@@ -901,9 +935,18 @@
             </p>
         </details>
 
-        <div style="text-align:center; margin-top:40px;">
-            <a href="index.html" style="color:var(--text-muted); text-decoration:underline; font-size:0.85rem;">Повернутися до головного меню</a>
+        <div class="footer-links">
+            <a href="index.html">Головна</a>
+            <a href="resume.html">Резюме</a>
+            <a href="ai-help.html">AI-самодопомога</a>
+            <a href="courses.html">Курси</a>
+            <a href="shop.html">Магазин</a>
+            <a href="contacts.html">Контакти</a>
         </div>
+
+        <p class="copyright">
+            © 2013–<span id="year">2026</span> PsyDoc — Катерина Тарасова · м. Рівне та онлайн
+        </p>
 
     </div>
 
@@ -1114,6 +1157,9 @@
             content.style.display = isOpen ? 'none' : 'block';
             icon.innerText = isOpen ? '＋' : '－';
         }
+
+        // Автооновлення року в копірайті
+        document.getElementById('year').textContent = new Date().getFullYear();
     </script>
 
 </body>
