@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Сторінку не знайдено | PsyDoc</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1814'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23d4af37'%3E%CE%A8%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/theme.css">
+  <style>
+    .err-wrap {
+      min-height: 76vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 18px;
+    }
+    .err-card {
+      max-width: 640px;
+      width: 100%;
+      text-align: center;
+      background: var(--bg-surface);
+      border: 1px solid var(--gold-border);
+      border-radius: 24px;
+      padding: 42px 28px;
+      box-shadow: 0 20px 54px rgba(0, 0, 0, 0.42);
+    }
+    .err-code {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(3.4rem, 10vw, 5.2rem);
+      font-weight: 700;
+      color: var(--gold-bright);
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+    .err-card h1 {
+      font-size: 1.45rem;
+      color: var(--text-main);
+      margin: 0 0 12px;
+    }
+    .err-card p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.6;
+      margin: 0 0 26px;
+    }
+    .err-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9T1EE5GH5Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-9T1EE5GH5Z');
+  </script>
+</head>
+<body>
+  <nav class="top-nav" aria-label="Головна навігація">
+    <a href="/index.html">Головна</a>
+    <a href="/resume.html">Резюме</a>
+    <a href="/practice.html">Самодопомога</a>
+    <a href="/ai-help.html">AI-самодопомога</a>
+    <a href="/tests.html">Тести</a>
+    <a href="/lab/index.html">Лабораторія</a>
+    <a href="/courses.html">Курси</a>
+    <a href="/shop.html">Магазин</a>
+    <a href="/contacts.html">Контакти</a>
+  </nav>
+
+  <main class="err-wrap">
+    <section class="err-card">
+      <div class="err-code">404</div>
+      <h1>Сторінку не знайдено</h1>
+      <p>Можливо, в адресі трапився одрук або сторінку було перенесено. Оберіть потрібний розділ сайту PsyDoc нижче.</p>
+      <div class="err-actions">
+        <a href="/index.html" class="cta-btn cta-gold">🏠 На головну</a>
+        <a href="/lab/index.html" class="cta-btn cta-sage">🧪 Клінічна лабораторія</a>
+        <a href="/tests.html" class="cta-btn cta-ghost">📋 13 онлайн-тестів</a>
+        <a href="/shop.html" class="cta-btn cta-ghost">📚 Магазин</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="footer-links">
+    <a href="/index.html">Головна</a>
+    <a href="/shop.html">Магазин</a>
+    <a href="/contacts.html">Контакти</a>
+    <a href="/privacy.html">Політика конфіденційності</a>
+    <a href="/terms.html">Публічна оферта</a>
+  </div>
+  <p class="copyright">© <span id="year">2026</span> PsyDoc · Катерина Тарасова</p>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

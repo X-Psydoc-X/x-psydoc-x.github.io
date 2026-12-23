@@ -1,6 +1,6 @@
 {
   "product": "PsyDoc Clinical Practice Lab",
-  "version": "1.1.2-final-shop-download",
+  "version": "1.2.1-team-portraits",
   "stage": "4.2-final-pre-publish",
   "last_legal_and_contacts_check": "2026-12-23",
   "branch": "feat/clinical-practice-lab-v1.1",
@@ -8,29 +8,39 @@
   "total_files": 27,
   "files": [
     {
+      "path": "404.html",
+      "bytes": 3849,
+      "sha256": "ad88b06d1bc67d8553895fea97a6a4b26b24cf0bea061d513dc8a2d383af59dd"
+    },
+    {
       "path": "README.md",
       "bytes": 18,
       "sha256": "a83f49ad6839ef0d2a0e97076e5c6edcdfcfe64ae24a0081a0848bd69f5c383e"
     },
     {
       "path": "ai-help.html",
-      "bytes": 79633,
-      "sha256": "e38b14ba81c1c483230d6cf1f384371337a02d62da7174e5d01a5e73b5a07b1a"
+      "bytes": 80089,
+      "sha256": "7144922b575e617d9ebf0d9d9d0d20a4722d53567a8abce72a396d84f9303b59"
+    },
+    {
+      "path": "anastasiia.jpg",
+      "bytes": 53415,
+      "sha256": "2cb6d91c6ef9c93a0ca8597bdf571b2be135486cb6cfab89a9bb2830eb157753"
     },
     {
       "path": "avatar.jpg",
-      "bytes": 742882,
-      "sha256": "5a5b7433fa2537f073fc24be206a71108ccee0eac1b00b6ea5cc81e7370978f6"
+      "bytes": 130362,
+      "sha256": "a79f7deec432582fed3f1a03bfe0a671c287481f07a225f49613548c103a5f18"
     },
     {
       "path": "contacts.html",
-      "bytes": 26408,
-      "sha256": "d0783211dafeefeacf1353e414e46e6db7ae6ef9854a1442e32e4ecdbf798151"
+      "bytes": 26866,
+      "sha256": "ec469b41bdb37c8f158781f6cb7c5a240910523039a34bde1244d2298510c3f7"
     },
     {
       "path": "courses.html",
-      "bytes": 34504,
-      "sha256": "e8a560fc526f9f11005a724c20a7832989c6a96f94647cc16aaaf595b591928c"
+      "bytes": 34960,
+      "sha256": "3a04c549837681b324f562ebbe9a1492bfd1f9d7fab7b39191f2668e594a9c18"
     },
     {
       "path": "google44bd6e4866c592e7.html",
@@ -39,8 +49,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 44487,
-      "sha256": "2e1502f7be8bf86f1076f6b870f091dff19463f8edfdfc006beda9a686118c8e"
+      "bytes": 46487,
+      "sha256": "eec5f8f85d3930c6a394bdb8509746099efb1ed6f8c55cc74e0e6f297db35d39"
+    },
+    {
+      "path": "kateryna.jpg",
+      "bytes": 49001,
+      "sha256": "1bafcd223dabbad9b9184ebaaf5d20b8f99291a226dad06c17a3af01e03162f1"
     },
     {
       "path": "lab/css/lab.css",
@@ -94,8 +109,8 @@
     },
     {
       "path": "lab/index.html",
-      "bytes": 11914,
-      "sha256": "579264c3dd3a41971bca566b71837a144bec0eb8dd579242880b623bc91f16d2"
+      "bytes": 12068,
+      "sha256": "1e549b5080f9b9f659f164191f63bf635213cf6000ad4319fbb6879f850a3537"
     },
     {
       "path": "lab/js/app.js",
@@ -108,14 +123,24 @@
       "sha256": "91d1ead190a6d25c113ab7b2b0cba20b5b3bf5c8210beeb7c950c4f9396d3936"
     },
     {
+      "path": "og-cover.jpg",
+      "bytes": 98373,
+      "sha256": "71621234c2631f1085b101a6e3c9e02fc4bc41532a7fa7baffb2c79433633211"
+    },
+    {
       "path": "practice.html",
-      "bytes": 57259,
-      "sha256": "422e0d2cb87949bf519f332d4ac0770ca4a83574029175788499d65c26e26a9e"
+      "bytes": 57715,
+      "sha256": "74ab6f5b96e1421ef96ff5936a62ec6f92582fcabc1d06bccc5b946ac303bdd4"
+    },
+    {
+      "path": "privacy.html",
+      "bytes": 10380,
+      "sha256": "735d60e17d9a95445f7e97cd34bb968c9fcea4e4e6b21bc12f65156e7f3dfdc4"
     },
     {
       "path": "resume.html",
-      "bytes": 33998,
-      "sha256": "c2fe2c5c89b985ed13fb358085657f78f0f78ffd0d87e0b7497c9c091d760e6c"
+      "bytes": 34456,
+      "sha256": "7c462b63915fd8919866fd6210f79da80fd18e71875cad407ca893d8c4c08716"
     },
     {
       "path": "robots.txt",
@@ -124,18 +149,23 @@
     },
     {
       "path": "shop.html",
-      "bytes": 51368,
-      "sha256": "8bd02640ec5a885934e17631d80df82ca2654d62b4a9099237e5a9aebf667a37"
+      "bytes": 51834,
+      "sha256": "79b8356a4e05022dbc03bac224ea6e7f4f72ceaa68bd28b9af4e759ed2324c5a"
     },
     {
       "path": "sitemap.xml",
-      "bytes": 1649,
-      "sha256": "17de58bc9b051ed559c50f51ab34dca72943a05fc2e3bcb447e76233f3ed907c"
+      "bytes": 1993,
+      "sha256": "1bd9491d37d8ca33e9624a06474603e468080dba30cb68b2e968eabd6327eabe"
+    },
+    {
+      "path": "terms.html",
+      "bytes": 10703,
+      "sha256": "76b4737b2205c28076fa032b2a3311ae471066db355e5ff8824f0c78082f6615"
     },
     {
       "path": "tests.html",
-      "bytes": 172842,
-      "sha256": "2b24f4f01297bf8bde7109031f1a598c48029c61f5eea63cc96799ffeb0cec74"
+      "bytes": 173298,
+      "sha256": "f07bc1c6583199c7b7390c7e64ec59d7bd153cb6a2c8b670916ad558f4431d42"
     },
     {
       "path": "theme.css",
@@ -143,5 +173,5 @@
       "sha256": "184d463e76b3e7cbf8bde18b9a86fab619016d5220d4d2347a96ad56166c7c9f"
     }
   ],
-  "file_count": 29
+  "file_count": 35
 }
