@@ -224,6 +224,10 @@
         <div class="lab-card">
           <h2>${esc(lib.display_title || 'Анотований навігатор п’ятитомної системи клінічної психології PsyDoc')}</h2>
           <p class="lab-muted">5 томів · 15 тематичних блоків · 64 аудовані глави. ${esc(lib.full_text_notice || '')}</p>
+          <div class="lab-toolbar" style="margin-top:10px;gap:10px;">
+            <a class="lab-btn lab-btn-gold" href="../shop.html#clinical5v">📚 Отримати повний п’ятитомник (64 глави + 100 кейсів) →</a>
+            <a class="lab-btn" href="https://t.me/x_psydoc_x?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%9A%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%BE!%20%D0%A6%D1%96%D0%BA%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%B9%20%D0%BF%E2%80%99%D1%8F%D1%82%D0%B8%D1%82%D0%BE%D0%BC%D0%BD%D0%B8%D0%BA%20PsyDoc%20%2B%20100%20%D0%BA%D0%B5%D0%B9%D1%81%D1%96%D0%B2." target="_blank" rel="noopener noreferrer">💬 Замовити в Telegram</a>
+          </div>
           <div class="chip-row">
             ${lib.volumes.map(v => `<span class="badge ${libFilters.vol === String(v.id) ? 'badge-gold' : ''}">${esc(v.short)}: ${esc(v.title)} (${esc(v.status)})</span>`).join('')}
           </div>
