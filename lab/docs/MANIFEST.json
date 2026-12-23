@@ -1,0 +1,146 @@
+{
+  "product": "PsyDoc Clinical Practice Lab",
+  "version": "1.1.1-final-seo",
+  "stage": "4.2-final-pre-publish",
+  "last_legal_and_contacts_check": "2026-12-23",
+  "branch": "feat/clinical-practice-lab-v1.1",
+  "generated_utc": "2026-12-23T19:34:10Z",
+  "total_files": 27,
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 18,
+      "sha256": "a83f49ad6839ef0d2a0e97076e5c6edcdfcfe64ae24a0081a0848bd69f5c383e"
+    },
+    {
+      "path": "ai-help.html",
+      "size_bytes": 79633,
+      "sha256": "e38b14ba81c1c483230d6cf1f384371337a02d62da7174e5d01a5e73b5a07b1a"
+    },
+    {
+      "path": "avatar.jpg",
+      "size_bytes": 742882,
+      "sha256": "5a5b7433fa2537f073fc24be206a71108ccee0eac1b00b6ea5cc81e7370978f6"
+    },
+    {
+      "path": "contacts.html",
+      "size_bytes": 26408,
+      "sha256": "d0783211dafeefeacf1353e414e46e6db7ae6ef9854a1442e32e4ecdbf798151"
+    },
+    {
+      "path": "courses.html",
+      "size_bytes": 34504,
+      "sha256": "e8a560fc526f9f11005a724c20a7832989c6a96f94647cc16aaaf595b591928c"
+    },
+    {
+      "path": "google44bd6e4866c592e7.html",
+      "size_bytes": 53,
+      "sha256": "2b93c5a382591a2aad355c9e02018aef7ce1118ea16d9444eb4baebb74940067"
+    },
+    {
+      "path": "index.html",
+      "size_bytes": 44487,
+      "sha256": "2e1502f7be8bf86f1076f6b870f091dff19463f8edfdfc006beda9a686118c8e"
+    },
+    {
+      "path": "practice.html",
+      "size_bytes": 57259,
+      "sha256": "422e0d2cb87949bf519f332d4ac0770ca4a83574029175788499d65c26e26a9e"
+    },
+    {
+      "path": "resume.html",
+      "size_bytes": 33998,
+      "sha256": "c2fe2c5c89b985ed13fb358085657f78f0f78ffd0d87e0b7497c9c091d760e6c"
+    },
+    {
+      "path": "robots.txt",
+      "size_bytes": 74,
+      "sha256": "c8ca6efe850b4bd7a2e1eacee22546af63cd5718247022b25a1b95c52b3aab7c"
+    },
+    {
+      "path": "shop.html",
+      "size_bytes": 44491,
+      "sha256": "a1755f02762f6234504883b25ec358f01a36de2c78314f2ab5f997f50b589bf5"
+    },
+    {
+      "path": "sitemap.xml",
+      "size_bytes": 1649,
+      "sha256": "17de58bc9b051ed559c50f51ab34dca72943a05fc2e3bcb447e76233f3ed907c"
+    },
+    {
+      "path": "tests.html",
+      "size_bytes": 172842,
+      "sha256": "2b24f4f01297bf8bde7109031f1a598c48029c61f5eea63cc96799ffeb0cec74"
+    },
+    {
+      "path": "theme.css",
+      "size_bytes": 6310,
+      "sha256": "184d463e76b3e7cbf8bde18b9a86fab619016d5220d4d2347a96ad56166c7c9f"
+    },
+    {
+      "path": "lab/index.html",
+      "size_bytes": 11914,
+      "sha256": "579264c3dd3a41971bca566b71837a144bec0eb8dd579242880b623bc91f16d2"
+    },
+    {
+      "path": "lab/css/lab.css",
+      "size_bytes": 10765,
+      "sha256": "a6eb28267db1e5147baf5be16eed62f1e97a1f4b079a203b0c62257f00ef1c2d"
+    },
+    {
+      "path": "lab/data/cases100.json",
+      "size_bytes": 321231,
+      "sha256": "5095c9d05caf6515c239a2ccc2dc4a19e7fb4da64c75c7d69eaef8e35dc390be"
+    },
+    {
+      "path": "lab/data/labs_data.json",
+      "size_bytes": 157677,
+      "sha256": "9bc44ae065e34af137f888386d7ed82f789c47012d7feec1a281c68137b36d73"
+    },
+    {
+      "path": "lab/data/library.json",
+      "size_bytes": 211024,
+      "sha256": "2a11f31a859389f0648f888e6de5ad4f64be63283483de874775e905853761ce"
+    },
+    {
+      "path": "lab/docs/BACKEND_PLAN_SUPABASE_AI.md",
+      "size_bytes": 2338,
+      "sha256": "309b76013ee24650c3349567f564deb61e5b61b3fa52158a2b01536363888b02"
+    },
+    {
+      "path": "lab/docs/CHANGELOG.md",
+      "size_bytes": 8995,
+      "sha256": "09ab3b086fbd32d784db7afabff6068d3d51055be0204eb4b0f0bb870da7117f"
+    },
+    {
+      "path": "lab/docs/CHANGES_LOG.md",
+      "size_bytes": 2330,
+      "sha256": "b84a80d3653a2cd862001fc8e7ec3f759dff26de31f1c8f4898996a89b6ac336"
+    },
+    {
+      "path": "lab/docs/DEPLOYMENT_GUIDE_GITHUB.md",
+      "size_bytes": 1249,
+      "sha256": "c0e0c62d73ae70ab72c3889850ed0d49e47db36ddbfafd1ed69aa1d765e3e201"
+    },
+    {
+      "path": "lab/docs/KNOWN_LIMITATIONS_v1.1.md",
+      "size_bytes": 3154,
+      "sha256": "743a9d7d6c994b92698a896dab563fb3e3848d7c3e6a55e531f1d722d4b2b7a8"
+    },
+    {
+      "path": "lab/docs/REAUDIT_REPORT_v1.1.md",
+      "size_bytes": 3722,
+      "sha256": "8a8abba1086a5bf3254e90461bab1ebccdd7bb001e855d3cfba7c6488147c386"
+    },
+    {
+      "path": "lab/js/app.js",
+      "size_bytes": 66829,
+      "sha256": "19ae31f28a71bc609903463bd1a277ecd1547436bdddae3190b97b4c8cb8e1b0"
+    },
+    {
+      "path": "lab/js/storage.js",
+      "size_bytes": 4707,
+      "sha256": "91d1ead190a6d25c113ab7b2b0cba20b5b3bf5c8210beeb7c950c4f9396d3936"
+    }
+  ]
+}
